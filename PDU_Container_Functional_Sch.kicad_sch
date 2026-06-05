@@ -5,7 +5,7 @@
 	(uuid "65fc659f-7cf6-4f41-a76c-6258621b1616")
 	(paper "A3")
 	(lib_symbols
-		(symbol "Block_4"
+		(symbol "Block_1"
 			(pin_numbers
 				(hide yes)
 			)
@@ -14,7 +14,7 @@
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "D11"
+			(property "Reference" "D12"
 				(at 0 1.524 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -25,7 +25,7 @@
 					)
 				)
 			)
-			(property "Value" "Current Sensor"
+			(property "Value" "Датчик тока"
 				(at 0 1.778 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -114,17 +114,17 @@
 					)
 				)
 			)
-			(symbol "Block_4_1_1"
+			(symbol "Block_1_1_1"
 				(polyline
 					(pts
-						(xy -8.89 -8.89) (xy -8.89 -20.32) (xy 8.89 -20.32) (xy 8.89 -8.89)
+						(xy -1.27 -8.89) (xy -8.89 -8.89)
 					)
 					(stroke
-						(width 0.254)
+						(width 0.762)
 						(type solid)
 					)
 					(fill
-						(type background)
+						(type none)
 					)
 				)
 				(polyline
@@ -141,17 +141,6 @@
 				)
 				(circle
 					(center 0 -8.89)
-					(radius 8.89)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(circle
-					(center 0 -8.89)
 					(radius 3.7027)
 					(stroke
 						(width 0.254)
@@ -161,9 +150,20 @@
 						(type none)
 					)
 				)
+				(circle
+					(center 0 -8.89)
+					(radius 8.89)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type background)
+					)
+				)
 				(pin passive line
-					(at -12.7 -8.89 0)
-					(length 12.7)
+					(at -8.89 -8.89 0)
+					(length 0)
 					(name ""
 						(effects
 							(font
@@ -180,7 +180,7 @@
 					)
 				)
 				(pin passive line
-					(at 0 -24.13 90)
+					(at 0 -21.59 90)
 					(length 3.81)
 					(name ""
 						(effects
@@ -198,8 +198,8 @@
 					)
 				)
 				(pin passive line
-					(at 12.7 -8.89 180)
-					(length 3.81)
+					(at 8.89 -8.89 180)
+					(length 0)
 					(name ""
 						(effects
 							(font
@@ -227,7 +227,7 @@
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "D11"
+			(property "Reference" "D12"
 				(at 0 1.524 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -238,7 +238,7 @@
 					)
 				)
 			)
-			(property "Value" "Current Sensor"
+			(property "Value" "Датчик тока"
 				(at 0 1.778 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -330,14 +330,14 @@
 			(symbol "Block_5_1_1"
 				(polyline
 					(pts
-						(xy -8.89 -8.89) (xy -8.89 -20.32) (xy 8.89 -20.32) (xy 8.89 -8.89)
+						(xy -1.27 -8.89) (xy -8.89 -8.89)
 					)
 					(stroke
-						(width 0.254)
+						(width 0.762)
 						(type solid)
 					)
 					(fill
-						(type background)
+						(type none)
 					)
 				)
 				(polyline
@@ -354,17 +354,6 @@
 				)
 				(circle
 					(center 0 -8.89)
-					(radius 8.89)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(circle
-					(center 0 -8.89)
 					(radius 3.7027)
 					(stroke
 						(width 0.254)
@@ -374,9 +363,20 @@
 						(type none)
 					)
 				)
+				(circle
+					(center 0 -8.89)
+					(radius 8.89)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type background)
+					)
+				)
 				(pin passive line
-					(at -12.7 -8.89 0)
-					(length 12.7)
+					(at -8.89 -8.89 0)
+					(length 0)
 					(name ""
 						(effects
 							(font
@@ -393,7 +393,7 @@
 					)
 				)
 				(pin passive line
-					(at 0 -24.13 90)
+					(at 0 -21.59 90)
 					(length 3.81)
 					(name ""
 						(effects
@@ -411,8 +411,8 @@
 					)
 				)
 				(pin passive line
-					(at 12.7 -8.89 180)
-					(length 3.81)
+					(at 8.89 -8.89 180)
+					(length 0)
 					(name ""
 						(effects
 							(font
@@ -543,7 +543,7 @@
 			(symbol "Block_6_1_1"
 				(rectangle
 					(start -7.62 0)
-					(end 7.62 -27.94)
+					(end 7.62 -38.1)
 					(stroke
 						(width 0.254)
 						(type solid)
@@ -565,8 +565,8 @@
 					)
 				)
 				(rectangle
-					(start -2.54 -11.43)
-					(end 2.54 -16.51)
+					(start -2.54 -16.51)
+					(end 2.54 -21.59)
 					(stroke
 						(width 0)
 						(type solid)
@@ -577,7 +577,7 @@
 				)
 				(polyline
 					(pts
-						(xy -2.54 -11.684) (xy -3.048 -11.684)
+						(xy -2.54 -16.764) (xy -3.048 -16.764)
 					)
 					(stroke
 						(width 0)
@@ -589,7 +589,7 @@
 				)
 				(polyline
 					(pts
-						(xy -2.54 -11.938) (xy -3.048 -11.938)
+						(xy -2.54 -17.018) (xy -3.048 -17.018)
 					)
 					(stroke
 						(width 0)
@@ -601,7 +601,7 @@
 				)
 				(polyline
 					(pts
-						(xy -2.54 -12.192) (xy -3.048 -12.192)
+						(xy -2.54 -17.272) (xy -3.048 -17.272)
 					)
 					(stroke
 						(width 0)
@@ -613,7 +613,7 @@
 				)
 				(polyline
 					(pts
-						(xy -2.54 -12.446) (xy -3.048 -12.446)
+						(xy -2.54 -17.526) (xy -3.048 -17.526)
 					)
 					(stroke
 						(width 0)
@@ -625,7 +625,7 @@
 				)
 				(polyline
 					(pts
-						(xy -2.54 -12.7) (xy -3.048 -12.7)
+						(xy -2.54 -17.78) (xy -3.048 -17.78)
 					)
 					(stroke
 						(width 0)
@@ -637,7 +637,7 @@
 				)
 				(polyline
 					(pts
-						(xy -2.54 -12.954) (xy -3.048 -12.954)
+						(xy -2.54 -18.034) (xy -3.048 -18.034)
 					)
 					(stroke
 						(width 0)
@@ -649,7 +649,7 @@
 				)
 				(polyline
 					(pts
-						(xy -2.54 -13.208) (xy -3.048 -13.208)
+						(xy -2.54 -18.288) (xy -3.048 -18.288)
 					)
 					(stroke
 						(width 0)
@@ -661,7 +661,7 @@
 				)
 				(polyline
 					(pts
-						(xy -2.54 -13.462) (xy -3.048 -13.462)
+						(xy -2.54 -18.542) (xy -3.048 -18.542)
 					)
 					(stroke
 						(width 0)
@@ -673,7 +673,7 @@
 				)
 				(polyline
 					(pts
-						(xy -2.54 -13.716) (xy -3.048 -13.716)
+						(xy -2.54 -18.796) (xy -3.048 -18.796)
 					)
 					(stroke
 						(width 0)
@@ -685,7 +685,7 @@
 				)
 				(polyline
 					(pts
-						(xy -2.54 -13.97) (xy -3.048 -13.97)
+						(xy -2.54 -19.05) (xy -3.048 -19.05)
 					)
 					(stroke
 						(width 0)
@@ -697,7 +697,7 @@
 				)
 				(polyline
 					(pts
-						(xy -2.54 -14.224) (xy -3.048 -14.224)
+						(xy -2.54 -19.304) (xy -3.048 -19.304)
 					)
 					(stroke
 						(width 0)
@@ -709,7 +709,7 @@
 				)
 				(polyline
 					(pts
-						(xy -2.54 -14.478) (xy -3.048 -14.478)
+						(xy -2.54 -19.558) (xy -3.048 -19.558)
 					)
 					(stroke
 						(width 0)
@@ -721,7 +721,7 @@
 				)
 				(polyline
 					(pts
-						(xy -2.54 -14.732) (xy -3.048 -14.732)
+						(xy -2.54 -19.812) (xy -3.048 -19.812)
 					)
 					(stroke
 						(width 0)
@@ -733,7 +733,7 @@
 				)
 				(polyline
 					(pts
-						(xy -2.54 -14.986) (xy -3.048 -14.986)
+						(xy -2.54 -20.066) (xy -3.048 -20.066)
 					)
 					(stroke
 						(width 0)
@@ -745,7 +745,7 @@
 				)
 				(polyline
 					(pts
-						(xy -2.54 -15.24) (xy -3.048 -15.24)
+						(xy -2.54 -20.32) (xy -3.048 -20.32)
 					)
 					(stroke
 						(width 0)
@@ -757,7 +757,7 @@
 				)
 				(polyline
 					(pts
-						(xy -2.54 -15.494) (xy -3.048 -15.494)
+						(xy -2.54 -20.574) (xy -3.048 -20.574)
 					)
 					(stroke
 						(width 0)
@@ -769,7 +769,7 @@
 				)
 				(polyline
 					(pts
-						(xy -2.54 -15.748) (xy -3.048 -15.748)
+						(xy -2.54 -20.828) (xy -3.048 -20.828)
 					)
 					(stroke
 						(width 0)
@@ -781,7 +781,7 @@
 				)
 				(polyline
 					(pts
-						(xy -2.54 -16.002) (xy -3.048 -16.002)
+						(xy -2.54 -21.082) (xy -3.048 -21.082)
 					)
 					(stroke
 						(width 0)
@@ -793,7 +793,7 @@
 				)
 				(polyline
 					(pts
-						(xy -2.54 -16.256) (xy -3.048 -16.256)
+						(xy -2.54 -21.336) (xy -3.048 -21.336)
 					)
 					(stroke
 						(width 0)
@@ -805,7 +805,7 @@
 				)
 				(polyline
 					(pts
-						(xy -2.286 -11.43) (xy -2.286 -10.922)
+						(xy -2.286 -16.51) (xy -2.286 -16.002)
 					)
 					(stroke
 						(width 0)
@@ -817,7 +817,7 @@
 				)
 				(polyline
 					(pts
-						(xy -2.286 -17.018) (xy -2.286 -16.51)
+						(xy -2.286 -22.098) (xy -2.286 -21.59)
 					)
 					(stroke
 						(width 0)
@@ -829,7 +829,7 @@
 				)
 				(polyline
 					(pts
-						(xy -2.032 -11.43) (xy -2.032 -10.922)
+						(xy -2.032 -16.51) (xy -2.032 -16.002)
 					)
 					(stroke
 						(width 0)
@@ -841,7 +841,7 @@
 				)
 				(polyline
 					(pts
-						(xy -2.032 -17.018) (xy -2.032 -16.51)
+						(xy -2.032 -22.098) (xy -2.032 -21.59)
 					)
 					(stroke
 						(width 0)
@@ -853,7 +853,7 @@
 				)
 				(polyline
 					(pts
-						(xy -1.778 -11.43) (xy -1.778 -10.922)
+						(xy -1.778 -16.51) (xy -1.778 -16.002)
 					)
 					(stroke
 						(width 0)
@@ -865,7 +865,7 @@
 				)
 				(polyline
 					(pts
-						(xy -1.778 -17.018) (xy -1.778 -16.51)
+						(xy -1.778 -22.098) (xy -1.778 -21.59)
 					)
 					(stroke
 						(width 0)
@@ -877,7 +877,7 @@
 				)
 				(polyline
 					(pts
-						(xy -1.524 -11.43) (xy -1.524 -10.922)
+						(xy -1.524 -16.51) (xy -1.524 -16.002)
 					)
 					(stroke
 						(width 0)
@@ -889,7 +889,7 @@
 				)
 				(polyline
 					(pts
-						(xy -1.524 -17.018) (xy -1.524 -16.51)
+						(xy -1.524 -22.098) (xy -1.524 -21.59)
 					)
 					(stroke
 						(width 0)
@@ -901,7 +901,7 @@
 				)
 				(polyline
 					(pts
-						(xy -1.27 -11.43) (xy -1.27 -10.922)
+						(xy -1.27 -16.51) (xy -1.27 -16.002)
 					)
 					(stroke
 						(width 0)
@@ -913,7 +913,7 @@
 				)
 				(polyline
 					(pts
-						(xy -1.27 -17.018) (xy -1.27 -16.51)
+						(xy -1.27 -22.098) (xy -1.27 -21.59)
 					)
 					(stroke
 						(width 0)
@@ -925,7 +925,7 @@
 				)
 				(polyline
 					(pts
-						(xy -1.016 -11.43) (xy -1.016 -10.922)
+						(xy -1.016 -16.51) (xy -1.016 -16.002)
 					)
 					(stroke
 						(width 0)
@@ -937,7 +937,7 @@
 				)
 				(polyline
 					(pts
-						(xy -1.016 -17.018) (xy -1.016 -16.51)
+						(xy -1.016 -22.098) (xy -1.016 -21.59)
 					)
 					(stroke
 						(width 0)
@@ -949,7 +949,7 @@
 				)
 				(polyline
 					(pts
-						(xy -0.762 -11.43) (xy -0.762 -10.922)
+						(xy -0.762 -16.51) (xy -0.762 -16.002)
 					)
 					(stroke
 						(width 0)
@@ -961,7 +961,7 @@
 				)
 				(polyline
 					(pts
-						(xy -0.762 -17.018) (xy -0.762 -16.51)
+						(xy -0.762 -22.098) (xy -0.762 -21.59)
 					)
 					(stroke
 						(width 0)
@@ -973,7 +973,7 @@
 				)
 				(polyline
 					(pts
-						(xy -0.508 -11.43) (xy -0.508 -10.922)
+						(xy -0.508 -16.51) (xy -0.508 -16.002)
 					)
 					(stroke
 						(width 0)
@@ -985,7 +985,7 @@
 				)
 				(polyline
 					(pts
-						(xy -0.508 -17.018) (xy -0.508 -16.51)
+						(xy -0.508 -22.098) (xy -0.508 -21.59)
 					)
 					(stroke
 						(width 0)
@@ -997,7 +997,7 @@
 				)
 				(polyline
 					(pts
-						(xy -0.254 -11.43) (xy -0.254 -10.922)
+						(xy -0.254 -16.51) (xy -0.254 -16.002)
 					)
 					(stroke
 						(width 0)
@@ -1009,7 +1009,7 @@
 				)
 				(polyline
 					(pts
-						(xy -0.254 -17.018) (xy -0.254 -16.51)
+						(xy -0.254 -22.098) (xy -0.254 -21.59)
 					)
 					(stroke
 						(width 0)
@@ -1021,7 +1021,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 -11.43) (xy 0 -10.922)
+						(xy 0 -16.51) (xy 0 -16.002)
 					)
 					(stroke
 						(width 0)
@@ -1033,7 +1033,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 -17.018) (xy 0 -16.51)
+						(xy 0 -22.098) (xy 0 -21.59)
 					)
 					(stroke
 						(width 0)
@@ -1045,7 +1045,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0.254 -11.43) (xy 0.254 -10.922)
+						(xy 0.254 -16.51) (xy 0.254 -16.002)
 					)
 					(stroke
 						(width 0)
@@ -1057,7 +1057,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0.254 -17.018) (xy 0.254 -16.51)
+						(xy 0.254 -22.098) (xy 0.254 -21.59)
 					)
 					(stroke
 						(width 0)
@@ -1069,7 +1069,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0.508 -11.43) (xy 0.508 -10.922)
+						(xy 0.508 -16.51) (xy 0.508 -16.002)
 					)
 					(stroke
 						(width 0)
@@ -1081,7 +1081,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0.508 -17.018) (xy 0.508 -16.51)
+						(xy 0.508 -22.098) (xy 0.508 -21.59)
 					)
 					(stroke
 						(width 0)
@@ -1093,7 +1093,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0.762 -11.43) (xy 0.762 -10.922)
+						(xy 0.762 -16.51) (xy 0.762 -16.002)
 					)
 					(stroke
 						(width 0)
@@ -1105,7 +1105,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0.762 -17.018) (xy 0.762 -16.51)
+						(xy 0.762 -22.098) (xy 0.762 -21.59)
 					)
 					(stroke
 						(width 0)
@@ -1117,7 +1117,7 @@
 				)
 				(polyline
 					(pts
-						(xy 1.016 -11.43) (xy 1.016 -10.922)
+						(xy 1.016 -16.51) (xy 1.016 -16.002)
 					)
 					(stroke
 						(width 0)
@@ -1129,7 +1129,7 @@
 				)
 				(polyline
 					(pts
-						(xy 1.016 -17.018) (xy 1.016 -16.51)
+						(xy 1.016 -22.098) (xy 1.016 -21.59)
 					)
 					(stroke
 						(width 0)
@@ -1141,7 +1141,7 @@
 				)
 				(polyline
 					(pts
-						(xy 1.27 -11.43) (xy 1.27 -10.922)
+						(xy 1.27 -16.51) (xy 1.27 -16.002)
 					)
 					(stroke
 						(width 0)
@@ -1153,7 +1153,7 @@
 				)
 				(polyline
 					(pts
-						(xy 1.27 -17.018) (xy 1.27 -16.51)
+						(xy 1.27 -22.098) (xy 1.27 -21.59)
 					)
 					(stroke
 						(width 0)
@@ -1165,7 +1165,7 @@
 				)
 				(polyline
 					(pts
-						(xy 1.524 -11.43) (xy 1.524 -10.922)
+						(xy 1.524 -16.51) (xy 1.524 -16.002)
 					)
 					(stroke
 						(width 0)
@@ -1177,7 +1177,7 @@
 				)
 				(polyline
 					(pts
-						(xy 1.524 -17.018) (xy 1.524 -16.51)
+						(xy 1.524 -22.098) (xy 1.524 -21.59)
 					)
 					(stroke
 						(width 0)
@@ -1189,7 +1189,7 @@
 				)
 				(polyline
 					(pts
-						(xy 1.778 -11.43) (xy 1.778 -10.922)
+						(xy 1.778 -16.51) (xy 1.778 -16.002)
 					)
 					(stroke
 						(width 0)
@@ -1201,7 +1201,7 @@
 				)
 				(polyline
 					(pts
-						(xy 1.778 -17.018) (xy 1.778 -16.51)
+						(xy 1.778 -22.098) (xy 1.778 -21.59)
 					)
 					(stroke
 						(width 0)
@@ -1213,7 +1213,7 @@
 				)
 				(polyline
 					(pts
-						(xy 2.032 -11.43) (xy 2.032 -10.922)
+						(xy 2.032 -16.51) (xy 2.032 -16.002)
 					)
 					(stroke
 						(width 0)
@@ -1225,7 +1225,7 @@
 				)
 				(polyline
 					(pts
-						(xy 2.032 -17.018) (xy 2.032 -16.51)
+						(xy 2.032 -22.098) (xy 2.032 -21.59)
 					)
 					(stroke
 						(width 0)
@@ -1237,7 +1237,7 @@
 				)
 				(polyline
 					(pts
-						(xy 2.286 -11.43) (xy 2.286 -10.922)
+						(xy 2.286 -16.51) (xy 2.286 -16.002)
 					)
 					(stroke
 						(width 0)
@@ -1249,7 +1249,7 @@
 				)
 				(polyline
 					(pts
-						(xy 2.286 -17.018) (xy 2.286 -16.51)
+						(xy 2.286 -22.098) (xy 2.286 -21.59)
 					)
 					(stroke
 						(width 0)
@@ -1261,7 +1261,7 @@
 				)
 				(polyline
 					(pts
-						(xy 3.048 -11.684) (xy 2.54 -11.684)
+						(xy 3.048 -16.764) (xy 2.54 -16.764)
 					)
 					(stroke
 						(width 0)
@@ -1273,7 +1273,7 @@
 				)
 				(polyline
 					(pts
-						(xy 3.048 -11.938) (xy 2.54 -11.938)
+						(xy 3.048 -17.018) (xy 2.54 -17.018)
 					)
 					(stroke
 						(width 0)
@@ -1285,7 +1285,7 @@
 				)
 				(polyline
 					(pts
-						(xy 3.048 -12.192) (xy 2.54 -12.192)
+						(xy 3.048 -17.272) (xy 2.54 -17.272)
 					)
 					(stroke
 						(width 0)
@@ -1297,7 +1297,7 @@
 				)
 				(polyline
 					(pts
-						(xy 3.048 -12.446) (xy 2.54 -12.446)
+						(xy 3.048 -17.526) (xy 2.54 -17.526)
 					)
 					(stroke
 						(width 0)
@@ -1309,7 +1309,7 @@
 				)
 				(polyline
 					(pts
-						(xy 3.048 -12.7) (xy 2.54 -12.7)
+						(xy 3.048 -17.78) (xy 2.54 -17.78)
 					)
 					(stroke
 						(width 0)
@@ -1321,7 +1321,7 @@
 				)
 				(polyline
 					(pts
-						(xy 3.048 -12.954) (xy 2.54 -12.954)
+						(xy 3.048 -18.034) (xy 2.54 -18.034)
 					)
 					(stroke
 						(width 0)
@@ -1333,7 +1333,7 @@
 				)
 				(polyline
 					(pts
-						(xy 3.048 -13.208) (xy 2.54 -13.208)
+						(xy 3.048 -18.288) (xy 2.54 -18.288)
 					)
 					(stroke
 						(width 0)
@@ -1345,7 +1345,7 @@
 				)
 				(polyline
 					(pts
-						(xy 3.048 -13.462) (xy 2.54 -13.462)
+						(xy 3.048 -18.542) (xy 2.54 -18.542)
 					)
 					(stroke
 						(width 0)
@@ -1357,7 +1357,7 @@
 				)
 				(polyline
 					(pts
-						(xy 3.048 -13.716) (xy 2.54 -13.716)
+						(xy 3.048 -18.796) (xy 2.54 -18.796)
 					)
 					(stroke
 						(width 0)
@@ -1369,7 +1369,7 @@
 				)
 				(polyline
 					(pts
-						(xy 3.048 -13.97) (xy 2.54 -13.97)
+						(xy 3.048 -19.05) (xy 2.54 -19.05)
 					)
 					(stroke
 						(width 0)
@@ -1381,7 +1381,7 @@
 				)
 				(polyline
 					(pts
-						(xy 3.048 -14.224) (xy 2.54 -14.224)
+						(xy 3.048 -19.304) (xy 2.54 -19.304)
 					)
 					(stroke
 						(width 0)
@@ -1393,7 +1393,7 @@
 				)
 				(polyline
 					(pts
-						(xy 3.048 -14.478) (xy 2.54 -14.478)
+						(xy 3.048 -19.558) (xy 2.54 -19.558)
 					)
 					(stroke
 						(width 0)
@@ -1405,7 +1405,7 @@
 				)
 				(polyline
 					(pts
-						(xy 3.048 -14.732) (xy 2.54 -14.732)
+						(xy 3.048 -19.812) (xy 2.54 -19.812)
 					)
 					(stroke
 						(width 0)
@@ -1417,7 +1417,7 @@
 				)
 				(polyline
 					(pts
-						(xy 3.048 -14.986) (xy 2.54 -14.986)
+						(xy 3.048 -20.066) (xy 2.54 -20.066)
 					)
 					(stroke
 						(width 0)
@@ -1429,7 +1429,7 @@
 				)
 				(polyline
 					(pts
-						(xy 3.048 -15.24) (xy 2.54 -15.24)
+						(xy 3.048 -20.32) (xy 2.54 -20.32)
 					)
 					(stroke
 						(width 0)
@@ -1441,7 +1441,7 @@
 				)
 				(polyline
 					(pts
-						(xy 3.048 -15.494) (xy 2.54 -15.494)
+						(xy 3.048 -20.574) (xy 2.54 -20.574)
 					)
 					(stroke
 						(width 0)
@@ -1453,7 +1453,7 @@
 				)
 				(polyline
 					(pts
-						(xy 3.048 -15.748) (xy 2.54 -15.748)
+						(xy 3.048 -20.828) (xy 2.54 -20.828)
 					)
 					(stroke
 						(width 0)
@@ -1465,7 +1465,7 @@
 				)
 				(polyline
 					(pts
-						(xy 3.048 -16.002) (xy 2.54 -16.002)
+						(xy 3.048 -21.082) (xy 2.54 -21.082)
 					)
 					(stroke
 						(width 0)
@@ -1477,7 +1477,7 @@
 				)
 				(polyline
 					(pts
-						(xy 3.048 -16.256) (xy 2.54 -16.256)
+						(xy 3.048 -21.336) (xy 2.54 -21.336)
 					)
 					(stroke
 						(width 0)
@@ -1550,6 +1550,42 @@
 				(polyline
 					(pts
 						(xy 7.62 -26.67) (xy 9.525 -26.035) (xy 9.525 -27.305) (xy 7.62 -26.67)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.62 -31.75) (xy 9.525 -31.115) (xy 9.525 -32.385) (xy 7.62 -31.75)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.62 -34.29) (xy 9.525 -33.655) (xy 9.525 -34.925) (xy 7.62 -34.29)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.62 -36.83) (xy 9.525 -36.195) (xy 9.525 -37.465) (xy 7.62 -36.83)
 					)
 					(stroke
 						(width 0)
@@ -1793,6 +1829,60 @@
 						)
 					)
 				)
+				(pin passive line
+					(at 11.43 -31.75 180)
+					(length 3.81)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 11.43 -34.29 180)
+					(length 3.81)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 11.43 -36.83 180)
+					(length 3.81)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
 			)
 			(embedded_fonts no)
 		)
@@ -1893,7 +1983,142 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Conn_01x01_1"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x01"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_01x01_1_1_1"
+				(rectangle
+					(start -1.27 1.27)
+					(end 1.27 -1.27)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start -1.27 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Connector_Generic:Conn_01x01"
+			(pin_numbers
+				(hide yes)
+			)
 			(pin_names
 				(offset 1.016)
 				(hide yes)
@@ -2089,28 +2314,6 @@
 					)
 				)
 			)
-			(property "Description P/N" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Function" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
 			(property "Product Name" ""
 				(at 0 0 0)
 				(show_name no)
@@ -2122,7 +2325,29 @@
 					)
 				)
 			)
+			(property "Description P/N" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(property "Replacement" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Function" ""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2155,13 +2380,13 @@
 					)
 				)
 			)
-			(symbol "Fuse_0_1"
+			(symbol "Fuse_1_1"
 				(rectangle
 					(start -2.54 6.35)
 					(end 2.54 -6.35)
 					(stroke
-						(width 0.254)
-						(type default)
+						(width 0.508)
+						(type solid)
 					)
 					(fill
 						(type none)
@@ -2169,21 +2394,19 @@
 				)
 				(polyline
 					(pts
-						(xy 0 7.62) (xy 0 -6.35)
+						(xy 0 6.35) (xy 0 -6.35)
 					)
 					(stroke
-						(width 0)
-						(type default)
+						(width 0.762)
+						(type solid)
 					)
 					(fill
 						(type none)
 					)
 				)
-			)
-			(symbol "Fuse_1_1"
 				(pin passive line
-					(at 0 7.62 270)
-					(length 1.27)
+					(at 0 6.35 270)
+					(length 0)
 					(name ""
 						(effects
 							(font
@@ -2200,8 +2423,8 @@
 					)
 				)
 				(pin passive line
-					(at 0 -7.62 90)
-					(length 1.27)
+					(at 0 -6.35 90)
+					(length 0)
 					(name ""
 						(effects
 							(font
@@ -2355,18 +2578,6 @@
 				(polyline
 					(pts
 						(xy -11.43 5.08) (xy -11.43 2.54) (xy -12.065 3.175) (xy -11.43 3.81)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 7.62 5.08) (xy 7.62 2.54) (xy 6.985 3.175) (xy 7.62 3.81)
 					)
 					(stroke
 						(width 0)
@@ -2556,30 +2767,6 @@
 						(type none)
 					)
 				)
-				(polyline
-					(pts
-						(xy 5.08 -2.54) (xy 3.175 3.81)
-					)
-					(stroke
-						(width 0.508)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 5.08 -2.54) (xy 5.08 -5.08)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
 			)
 			(symbol "Fujitsu_FTR-LYAA005x_1_1_1"
 				(polyline
@@ -2616,6 +2803,42 @@
 					)
 					(fill
 						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.08 -2.54) (xy 3.175 3.81)
+					)
+					(stroke
+						(width 0.762)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.08 -2.54) (xy 5.08 -5.08)
+					)
+					(stroke
+						(width 0.762)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.62 5.08) (xy 7.62 2.54) (xy 6.985 3.175) (xy 7.62 3.81)
+					)
+					(stroke
+						(width 0.762)
+						(type solid)
+					)
+					(fill
+						(type none)
 					)
 				)
 				(pin passive line
@@ -2691,8 +2914,8 @@
 					)
 				)
 				(pin passive line
-					(at 5.08 -7.62 90)
-					(length 2.54)
+					(at 5.08 -5.08 90)
+					(length 0)
 					(name ""
 						(effects
 							(font
@@ -2709,8 +2932,8 @@
 					)
 				)
 				(pin passive line
-					(at 7.62 7.62 270)
-					(length 2.54)
+					(at 7.62 5.08 270)
+					(length 0)
 					(name ""
 						(effects
 							(font
@@ -2949,18 +3172,6 @@
 						(type none)
 					)
 				)
-				(polyline
-					(pts
-						(xy 7.62 5.08) (xy 7.62 2.54) (xy 6.985 3.175) (xy 7.62 3.81)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
 			)
 			(symbol "Fujitsu_FTR-LYAA005x_2_0_1"
 				(rectangle
@@ -3141,30 +3352,6 @@
 						(type none)
 					)
 				)
-				(polyline
-					(pts
-						(xy 5.08 -2.54) (xy 3.175 3.81)
-					)
-					(stroke
-						(width 0.508)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 5.08 -2.54) (xy 5.08 -5.08)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
 			)
 			(symbol "Fujitsu_FTR-LYAA005x_2_1_1"
 				(polyline
@@ -3201,6 +3388,42 @@
 					)
 					(fill
 						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.08 -2.54) (xy 3.175 3.81)
+					)
+					(stroke
+						(width 0.762)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.08 -2.54) (xy 5.08 -5.08)
+					)
+					(stroke
+						(width 0.762)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.62 5.08) (xy 7.62 2.54) (xy 6.985 3.175) (xy 7.62 3.81)
+					)
+					(stroke
+						(width 0.762)
+						(type solid)
+					)
+					(fill
+						(type none)
 					)
 				)
 				(pin passive line
@@ -3276,8 +3499,8 @@
 					)
 				)
 				(pin passive line
-					(at 5.08 -7.62 90)
-					(length 2.54)
+					(at 5.08 -5.08 90)
+					(length 0)
 					(name ""
 						(effects
 							(font
@@ -3294,8 +3517,8 @@
 					)
 				)
 				(pin passive line
-					(at 7.62 7.62 270)
-					(length 2.54)
+					(at 7.62 5.08 270)
+					(length 0)
 					(name ""
 						(effects
 							(font
@@ -3534,18 +3757,6 @@
 						(type none)
 					)
 				)
-				(polyline
-					(pts
-						(xy 7.62 5.08) (xy 7.62 2.54) (xy 6.985 3.175) (xy 7.62 3.81)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
 			)
 			(symbol "Fujitsu_FTR-LYAA005x_3_0_1"
 				(rectangle
@@ -3726,30 +3937,6 @@
 						(type none)
 					)
 				)
-				(polyline
-					(pts
-						(xy 5.08 -2.54) (xy 3.175 3.81)
-					)
-					(stroke
-						(width 0.508)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 5.08 -2.54) (xy 5.08 -5.08)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
 			)
 			(symbol "Fujitsu_FTR-LYAA005x_3_1_1"
 				(polyline
@@ -3786,6 +3973,42 @@
 					)
 					(fill
 						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.08 -2.54) (xy 3.175 3.81)
+					)
+					(stroke
+						(width 0.762)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.08 -2.54) (xy 5.08 -5.08)
+					)
+					(stroke
+						(width 0.762)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.62 5.08) (xy 7.62 2.54) (xy 6.985 3.175) (xy 7.62 3.81)
+					)
+					(stroke
+						(width 0.762)
+						(type solid)
+					)
+					(fill
+						(type none)
 					)
 				)
 				(pin passive line
@@ -3861,8 +4084,8 @@
 					)
 				)
 				(pin passive line
-					(at 5.08 -7.62 90)
-					(length 2.54)
+					(at 5.08 -5.08 90)
+					(length 0)
 					(name ""
 						(effects
 							(font
@@ -3879,8 +4102,8 @@
 					)
 				)
 				(pin passive line
-					(at 7.62 7.62 270)
-					(length 2.54)
+					(at 7.62 5.08 270)
+					(length 0)
 					(name ""
 						(effects
 							(font
@@ -4119,18 +4342,6 @@
 						(type none)
 					)
 				)
-				(polyline
-					(pts
-						(xy 7.62 5.08) (xy 7.62 2.54) (xy 6.985 3.175) (xy 7.62 3.81)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
 			)
 			(symbol "Fujitsu_FTR-LYAA005x_4_0_1"
 				(rectangle
@@ -4311,30 +4522,6 @@
 						(type none)
 					)
 				)
-				(polyline
-					(pts
-						(xy 5.08 -2.54) (xy 3.175 3.81)
-					)
-					(stroke
-						(width 0.508)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 5.08 -2.54) (xy 5.08 -5.08)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
 			)
 			(symbol "Fujitsu_FTR-LYAA005x_4_1_1"
 				(polyline
@@ -4371,6 +4558,42 @@
 					)
 					(fill
 						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.08 -2.54) (xy 3.175 3.81)
+					)
+					(stroke
+						(width 0.762)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.08 -2.54) (xy 5.08 -5.08)
+					)
+					(stroke
+						(width 0.762)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.62 5.08) (xy 7.62 2.54) (xy 6.985 3.175) (xy 7.62 3.81)
+					)
+					(stroke
+						(width 0.762)
+						(type solid)
+					)
+					(fill
+						(type none)
 					)
 				)
 				(pin passive line
@@ -4446,8 +4669,8 @@
 					)
 				)
 				(pin passive line
-					(at 5.08 -7.62 90)
-					(length 2.54)
+					(at 5.08 -5.08 90)
+					(length 0)
 					(name ""
 						(effects
 							(font
@@ -4464,8 +4687,8 @@
 					)
 				)
 				(pin passive line
-					(at 7.62 7.62 270)
-					(length 2.54)
+					(at 7.62 5.08 270)
+					(length 0)
 					(name ""
 						(effects
 							(font
@@ -8705,6 +8928,900 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Label_34"
+			(pin_numbers
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D57"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Измерение напряжения"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(thickness 0.254)
+						(bold yes)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Product Name" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description P/N" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Replacement" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Function" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Label_34_1_1"
+				(pin input line
+					(at -15.24 0 0)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 15.24 0 180)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Label_35"
+			(pin_numbers
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D57"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Измерение напряжения"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(thickness 0.254)
+						(bold yes)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Product Name" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description P/N" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Replacement" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Function" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Label_35_1_1"
+				(pin input line
+					(at -15.24 0 0)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 15.24 0 180)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Label_36"
+			(pin_numbers
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D57"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Измерение напряжения"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(thickness 0.254)
+						(bold yes)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Product Name" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description P/N" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Replacement" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Function" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Label_36_1_1"
+				(pin input line
+					(at -15.24 0 0)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 15.24 0 180)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Label_37"
+			(pin_numbers
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D57"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Измерение напряжения"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(thickness 0.254)
+						(bold yes)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Product Name" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description P/N" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Replacement" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Function" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Label_37_1_1"
+				(pin input line
+					(at -15.24 0 0)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 15.24 0 180)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Label_38"
+			(pin_numbers
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D57"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Измерение напряжения"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(thickness 0.254)
+						(bold yes)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Product Name" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description P/N" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Replacement" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Function" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Label_38_1_1"
+				(pin input line
+					(at -15.24 0 0)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 15.24 0 180)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Label_4"
+			(pin_numbers
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D57"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Измерение напряжения"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(thickness 0.254)
+						(bold yes)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Product Name" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description P/N" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Replacement" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Function" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Label_4_1_1"
+				(pin input line
+					(at -15.24 0 0)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 15.24 0 180)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Label_5"
 			(pin_numbers
 				(hide yes)
@@ -9444,7 +10561,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "R_1"
+		(symbol "R_2"
 			(pin_numbers
 				(hide yes)
 			)
@@ -9456,7 +10573,7 @@
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "R4"
+			(property "Reference" "R5"
 				(at 6.35 0 90)
 				(show_name no)
 				(do_not_autoplace no)
@@ -9579,23 +10696,21 @@
 					)
 				)
 			)
-			(symbol "R_1_0_1"
+			(symbol "R_2_1_1"
 				(rectangle
 					(start -2.54 6.35)
 					(end 2.54 -6.35)
 					(stroke
-						(width 0.254)
-						(type default)
+						(width 0.508)
+						(type solid)
 					)
 					(fill
 						(type none)
 					)
 				)
-			)
-			(symbol "R_1_1_1"
 				(pin passive line
-					(at 0 7.62 270)
-					(length 1.27)
+					(at 0 6.35 270)
+					(length 0)
 					(name ""
 						(effects
 							(font
@@ -9612,8 +10727,8 @@
 					)
 				)
 				(pin passive line
-					(at 0 -7.62 90)
-					(length 1.27)
+					(at 0 -6.35 90)
+					(length 0)
 					(name ""
 						(effects
 							(font
@@ -9749,50 +10864,60 @@
 		)
 	)
 	(junction
-		(at 168.91 186.69)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "21cf1a16-f377-40ef-9b85-b081f4553618")
-	)
-	(junction
 		(at 198.12 193.04)
-		(diameter 0)
+		(diameter 1.778)
 		(color 0 0 0 0)
 		(uuid "50b2a60e-02bb-4adb-88e9-3b888d49ea9b")
 	)
 	(junction
 		(at 85.09 111.76)
-		(diameter 0)
+		(diameter 1.778)
 		(color 0 0 0 0)
 		(uuid "532db9fb-1760-40aa-809e-16b44c8f2148")
 	)
 	(junction
+		(at 168.91 114.3)
+		(diameter 1.778)
+		(color 0 0 0 0)
+		(uuid "534f5fe0-5b30-4053-bea0-1f43b1094705")
+	)
+	(junction
 		(at 85.09 184.15)
-		(diameter 0)
+		(diameter 1.778)
 		(color 0 0 0 0)
 		(uuid "887d935e-f36e-4778-8562-6f98c9c98c8f")
 	)
 	(junction
+		(at 168.91 186.69)
+		(diameter 1.778)
+		(color 0 0 0 0)
+		(uuid "b9707a70-7584-491f-b00a-70584cb2d3df")
+	)
+	(junction
 		(at 85.09 144.78)
-		(diameter 0)
+		(diameter 1.778)
 		(color 0 0 0 0)
 		(uuid "f14a1126-d236-43ad-b577-9b69f5610f6a")
 	)
-	(junction
-		(at 168.91 114.3)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "facd38de-fea8-4281-96c5-89544f7c2981")
-	)
 	(wire
 		(pts
-			(xy 57.15 49.53) (xy 52.07 49.53)
+			(xy 58.42 30.48) (xy 53.34 30.48)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "0fa0cdfe-4253-433e-904b-9061b859a22b")
+	)
+	(wire
+		(pts
+			(xy 190.5 186.69) (xy 203.2 186.69)
+		)
+		(stroke
+			(width 0.762)
+			(type default)
+		)
+		(uuid "1201ca0c-7317-4204-984c-cf48fc9609ed")
 	)
 	(wire
 		(pts
@@ -9806,23 +10931,13 @@
 	)
 	(wire
 		(pts
-			(xy 72.39 236.22) (xy 105.41 236.22)
+			(xy 72.39 236.22) (xy 106.68 236.22)
 		)
 		(stroke
 			(width 0.762)
 			(type default)
 		)
 		(uuid "18175b90-6587-4d7d-a818-00c4b62c8d80")
-	)
-	(wire
-		(pts
-			(xy 120.65 236.22) (xy 198.12 236.22)
-		)
-		(stroke
-			(width 0.762)
-			(type default)
-		)
-		(uuid "18674de9-5ba9-46e0-87ea-47ec36d9c47c")
 	)
 	(wire
 		(pts
@@ -9834,9 +10949,20 @@
 		)
 		(uuid "29d3962f-9e53-417b-8804-c4d349579854")
 	)
+	(polyline
+		(pts
+			(xy 203.2 193.04) (xy 205.74 193.04)
+		)
+		(stroke
+			(width 0.762)
+			(type solid)
+			(color 132 0 0 1)
+		)
+		(uuid "2b0e1c76-f924-4a91-9330-714c39e2ffa5")
+	)
 	(wire
 		(pts
-			(xy 96.52 58.42) (xy 95.25 58.42)
+			(xy 97.79 39.37) (xy 96.52 39.37)
 		)
 		(stroke
 			(width 0)
@@ -9854,15 +10980,16 @@
 		)
 		(uuid "3c402a65-a3a5-4b7b-9606-ce0cc9df3c5e")
 	)
-	(wire
+	(polyline
 		(pts
-			(xy 120.65 186.69) (xy 168.91 186.69)
+			(xy 69.85 111.76) (xy 72.39 111.76)
 		)
 		(stroke
 			(width 0.762)
-			(type default)
+			(type solid)
+			(color 132 0 0 1)
 		)
-		(uuid "3fd2325f-dee3-4133-b4a2-e5573c01d6bf")
+		(uuid "3dd9ac97-db9d-4de4-aad7-0ece81122681")
 	)
 	(wire
 		(pts
@@ -9874,6 +11001,28 @@
 		)
 		(uuid "43fe98ae-9ba2-48e2-be22-c2f90d10944f")
 	)
+	(polyline
+		(pts
+			(xy 69.85 119.38) (xy 72.39 119.38)
+		)
+		(stroke
+			(width 0.762)
+			(type solid)
+			(color 132 0 0 1)
+		)
+		(uuid "484ed772-b73c-439b-84be-5090e11bd780")
+	)
+	(polyline
+		(pts
+			(xy 55.88 119.38) (xy 62.23 119.38)
+		)
+		(stroke
+			(width 0.762)
+			(type solid)
+			(color 132 0 0 1)
+		)
+		(uuid "4d915967-e59d-4107-a337-f3f8aa68f030")
+	)
 	(wire
 		(pts
 			(xy 168.91 186.69) (xy 168.91 219.71)
@@ -9884,15 +11033,16 @@
 		)
 		(uuid "4f51eb0c-c2d8-4f85-9700-1f461ce5e2d3")
 	)
-	(wire
+	(polyline
 		(pts
-			(xy 120.65 219.71) (xy 168.91 219.71)
+			(xy 208.28 114.3) (xy 210.82 114.3)
 		)
 		(stroke
 			(width 0.762)
-			(type default)
+			(type solid)
+			(color 132 0 0 1)
 		)
-		(uuid "55ee67a1-951e-456e-8d3e-0447735058b0")
+		(uuid "58d4fb30-ec5f-4bba-ab2c-f62762324fc7")
 	)
 	(wire
 		(pts
@@ -9924,6 +11074,17 @@
 		)
 		(uuid "612146ce-bc72-493a-9722-0f2849d7b061")
 	)
+	(polyline
+		(pts
+			(xy 223.52 193.04) (xy 229.87 193.04)
+		)
+		(stroke
+			(width 0.762)
+			(type solid)
+			(color 132 0 0 1)
+		)
+		(uuid "64fbcc5e-cf59-4209-824f-6c357442875b")
+	)
 	(wire
 		(pts
 			(xy 72.39 111.76) (xy 85.09 111.76)
@@ -9933,6 +11094,16 @@
 			(type default)
 		)
 		(uuid "7103dc41-c755-4d70-99a4-66d55371b095")
+	)
+	(wire
+		(pts
+			(xy 118.11 147.32) (xy 168.91 147.32)
+		)
+		(stroke
+			(width 0.762)
+			(type default)
+		)
+		(uuid "7289a751-0639-47b8-92b8-e3eb3a677b34")
 	)
 	(wire
 		(pts
@@ -9946,27 +11117,7 @@
 	)
 	(wire
 		(pts
-			(xy 102.87 144.78) (xy 105.41 144.78)
-		)
-		(stroke
-			(width 0.762)
-			(type default)
-		)
-		(uuid "7a241a5b-41a2-41db-985f-4aae95f1846e")
-	)
-	(wire
-		(pts
-			(xy 120.65 147.32) (xy 168.91 147.32)
-		)
-		(stroke
-			(width 0.762)
-			(type default)
-		)
-		(uuid "7bc8af4d-588a-4acf-acee-889aebb17683")
-	)
-	(wire
-		(pts
-			(xy 85.09 111.76) (xy 105.41 111.76)
+			(xy 85.09 111.76) (xy 107.95 111.76)
 		)
 		(stroke
 			(width 0.762)
@@ -9976,7 +11127,17 @@
 	)
 	(wire
 		(pts
-			(xy 95.25 52.07) (xy 96.52 52.07)
+			(xy 101.6 144.78) (xy 107.95 144.78)
+		)
+		(stroke
+			(width 0.762)
+			(type default)
+		)
+		(uuid "88cadc01-cde0-4d98-b6d5-f454d0e375df")
+	)
+	(wire
+		(pts
+			(xy 96.52 33.02) (xy 97.79 33.02)
 		)
 		(stroke
 			(width 0)
@@ -9986,13 +11147,23 @@
 	)
 	(wire
 		(pts
-			(xy 85.09 217.17) (xy 87.63 217.17)
+			(xy 85.09 217.17) (xy 88.9 217.17)
 		)
 		(stroke
 			(width 0.762)
 			(type default)
 		)
 		(uuid "954645eb-dae0-44b3-9b27-4cf7472fd7d0")
+	)
+	(wire
+		(pts
+			(xy 168.91 186.69) (xy 172.72 186.69)
+		)
+		(stroke
+			(width 0.762)
+			(type default)
+		)
+		(uuid "9d72d16a-43e7-46b8-89b4-d8afc9e07421")
 	)
 	(wire
 		(pts
@@ -10006,13 +11177,24 @@
 	)
 	(wire
 		(pts
-			(xy 96.52 55.88) (xy 95.25 55.88)
+			(xy 97.79 36.83) (xy 96.52 36.83)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "9e518955-72e9-4af5-8c9f-68c284aeb79d")
+	)
+	(polyline
+		(pts
+			(xy 203.2 186.69) (xy 205.74 186.69)
+		)
+		(stroke
+			(width 0.762)
+			(type solid)
+			(color 132 0 0 1)
+		)
+		(uuid "9fefb52b-4cb7-4b97-a0ee-a8facc79936a")
 	)
 	(wire
 		(pts
@@ -10026,7 +11208,7 @@
 	)
 	(wire
 		(pts
-			(xy 96.52 60.96) (xy 95.25 60.96)
+			(xy 97.79 41.91) (xy 96.52 41.91)
 		)
 		(stroke
 			(width 0)
@@ -10044,6 +11226,27 @@
 		)
 		(uuid "ac19c7b9-f1c9-420e-a61d-015d53b4bb48")
 	)
+	(polyline
+		(pts
+			(xy 223.52 186.69) (xy 229.87 186.69)
+		)
+		(stroke
+			(width 0.762)
+			(type solid)
+			(color 132 0 0 1)
+		)
+		(uuid "ad26698e-2dcd-4489-b59a-c73c007dc549")
+	)
+	(wire
+		(pts
+			(xy 118.11 186.69) (xy 168.91 186.69)
+		)
+		(stroke
+			(width 0.762)
+			(type default)
+		)
+		(uuid "adbeea4c-90a0-4e49-8b1d-f280397ee518")
+	)
 	(wire
 		(pts
 			(xy 105.41 173.99) (xy 104.14 173.99)
@@ -10056,7 +11259,38 @@
 	)
 	(wire
 		(pts
-			(xy 85.09 184.15) (xy 105.41 184.15)
+			(xy 168.91 114.3) (xy 172.72 114.3)
+		)
+		(stroke
+			(width 0.762)
+			(type default)
+		)
+		(uuid "b1160ef3-c5ed-4a73-bf6f-e019ec6b19fd")
+	)
+	(wire
+		(pts
+			(xy 118.11 114.3) (xy 168.91 114.3)
+		)
+		(stroke
+			(width 0.762)
+			(type default)
+		)
+		(uuid "b37fadf7-7f65-4067-abbf-cf805fdbd019")
+	)
+	(polyline
+		(pts
+			(xy 208.28 120.65) (xy 210.82 120.65)
+		)
+		(stroke
+			(width 0.762)
+			(type solid)
+			(color 132 0 0 1)
+		)
+		(uuid "b3fc576b-3874-4b94-8b08-2dac90c8d735")
+	)
+	(wire
+		(pts
+			(xy 85.09 184.15) (xy 107.95 184.15)
 		)
 		(stroke
 			(width 0.762)
@@ -10066,13 +11300,24 @@
 	)
 	(wire
 		(pts
-			(xy 95.25 49.53) (xy 96.52 49.53)
+			(xy 96.52 30.48) (xy 97.79 30.48)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "bc6fc53b-4f21-4501-91bc-f04206a61c5c")
+	)
+	(polyline
+		(pts
+			(xy 55.88 111.76) (xy 62.23 111.76)
+		)
+		(stroke
+			(width 0.762)
+			(type solid)
+			(color 132 0 0 1)
+		)
+		(uuid "be5100d0-697c-434f-9aa6-50316fd4caf8")
 	)
 	(wire
 		(pts
@@ -10116,13 +11361,24 @@
 	)
 	(wire
 		(pts
-			(xy 69.85 49.53) (xy 72.39 49.53)
+			(xy 71.12 30.48) (xy 73.66 30.48)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "cd8f81fb-9a5d-4ddf-96a3-1a6d39215f7a")
+	)
+	(polyline
+		(pts
+			(xy 220.98 114.3) (xy 229.87 114.3)
+		)
+		(stroke
+			(width 0.762)
+			(type solid)
+			(color 132 0 0 1)
+		)
+		(uuid "cf645a79-e605-40ac-9f72-84bcbdab8dde")
 	)
 	(wire
 		(pts
@@ -10144,29 +11400,30 @@
 		)
 		(uuid "d2972a69-03f5-4e4b-8509-5a91626782f3")
 	)
+	(polyline
+		(pts
+			(xy 220.98 120.65) (xy 229.87 120.65)
+		)
+		(stroke
+			(width 0.762)
+			(type solid)
+			(color 132 0 0 1)
+		)
+		(uuid "db33260c-5587-41f1-b663-ce2818864d99")
+	)
 	(wire
 		(pts
-			(xy 203.2 186.69) (xy 194.31 186.69)
+			(xy 101.6 217.17) (xy 107.95 217.17)
 		)
 		(stroke
 			(width 0.762)
 			(type default)
 		)
-		(uuid "d8687950-a0c5-4274-982f-3940e92484e6")
+		(uuid "dca54569-68ef-4377-9045-b3568d99010b")
 	)
 	(wire
 		(pts
-			(xy 120.65 114.3) (xy 168.91 114.3)
-		)
-		(stroke
-			(width 0.762)
-			(type default)
-		)
-		(uuid "e3dac479-1d16-4aee-8cad-c9f7db1affed")
-	)
-	(wire
-		(pts
-			(xy 85.09 144.78) (xy 87.63 144.78)
+			(xy 85.09 144.78) (xy 88.9 144.78)
 		)
 		(stroke
 			(width 0.762)
@@ -10176,23 +11433,43 @@
 	)
 	(wire
 		(pts
-			(xy 194.31 114.3) (xy 208.28 114.3)
+			(xy 119.38 236.22) (xy 198.12 236.22)
 		)
 		(stroke
 			(width 0.762)
 			(type default)
 		)
-		(uuid "e9fdf205-11f5-4a86-9542-88954a76b898")
+		(uuid "e95b696a-e695-4ced-9abc-462db14160ce")
 	)
 	(wire
 		(pts
-			(xy 96.52 63.5) (xy 95.25 63.5)
+			(xy 190.5 114.3) (xy 208.28 114.3)
+		)
+		(stroke
+			(width 0.762)
+			(type default)
+		)
+		(uuid "f786e8e2-7c59-4b74-a876-3ca2c9bb4219")
+	)
+	(wire
+		(pts
+			(xy 97.79 44.45) (xy 96.52 44.45)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "f993e6e9-d48e-421b-a0f7-de513fdf92f6")
+	)
+	(wire
+		(pts
+			(xy 118.11 219.71) (xy 168.91 219.71)
+		)
+		(stroke
+			(width 0.762)
+			(type default)
+		)
+		(uuid "f9c75523-e773-4142-82f8-1e356fa2c7e5")
 	)
 	(wire
 		(pts
@@ -10204,15 +11481,160 @@
 		)
 		(uuid "fbb9361f-0d92-4bfe-92e4-8bfdc2c703f4")
 	)
-	(wire
-		(pts
-			(xy 102.87 217.17) (xy 105.41 217.17)
+	(symbol
+		(lib_name "Fujitsu_FTR-LYAA005x_2")
+		(lib_id "Relay:Fujitsu_FTR-LYAA005x")
+		(at 113.03 179.07 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "00e36581-f2ce-496d-9b47-7c6340b9a3ea")
+		(property "Reference" "K5"
+			(at 113.03 163.83 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
-		(stroke
-			(width 0.762)
-			(type default)
+		(property "Value" "Контактор"
+			(at 113.03 161.29 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+					(bold yes)
+				)
+			)
 		)
-		(uuid "fe2d0483-0f13-4502-a605-e40b3b91b8ca")
+		(property "Footprint" "Relay_THT:Relay_SPST-NO_Fujitsu_FTR-LYAA005x_FormA_Vertical"
+			(at 111.76 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" "https://www.fujitsu.com/sg/imagesgig5/ftr-ly.pdf"
+			(at 109.22 196.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" "Relay, SPST Form A, vertical mount, 5-60V coil, 6A, 250VAC, 28 x 5 x 15mm"
+			(at 113.03 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Product Name" ""
+			(at 113.03 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description P/N" ""
+			(at 113.03 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Replacement" ""
+			(at 113.03 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" ""
+			(at 113.03 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "A2"
+			(uuid "79a71187-e6c1-4192-b14a-a58824a41a7a")
+		)
+		(pin "A2"
+			(uuid "d84dcdf9-e6c4-41d0-a17b-64577d285ee7")
+		)
+		(pin "A1"
+			(uuid "3a40ab7c-55e9-49b6-a117-36af1ec267ff")
+		)
+		(pin "A1"
+			(uuid "ea5e24a2-c60d-46a0-8a5a-04e0bb016e40")
+		)
+		(pin ""
+			(uuid "7feb9fe1-434a-4d92-b902-83d58f641931")
+		)
+		(pin ""
+			(uuid "d4bb92f5-e671-4949-9b54-faa5739b4c8a")
+		)
+		(pin ""
+			(uuid "498af583-1d46-4d63-a69b-8d42dba25fb7")
+		)
+		(pin ""
+			(uuid "e6164ee1-87a6-46c7-8d30-5b6ec07b99af")
+		)
+		(pin ""
+			(uuid "e8809269-1777-4606-b2ff-1a0476bd285d")
+		)
+		(pin ""
+			(uuid "b1ee27be-cbed-46e4-b347-749043a2e5f0")
+		)
+		(instances
+			(project "PDU_Container_Functional_Sch"
+				(path "/65fc659f-7cf6-4f41-a76c-6258621b1616"
+					(reference "K5")
+					(unit 1)
+				)
+			)
+		)
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -10296,7 +11718,7 @@
 	(symbol
 		(lib_name "Label_16")
 		(lib_id "Block_Template:Label")
-		(at 107.95 52.07 0)
+		(at 109.22 33.02 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10306,7 +11728,7 @@
 		(dnp no)
 		(uuid "054be39b-7db1-49e0-a172-ee0072733729")
 		(property "Reference" "D29"
-			(at 107.95 52.07 0)
+			(at 109.22 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10317,7 +11739,7 @@
 			)
 		)
 		(property "Value" "Измерение тока"
-			(at 107.95 52.07 0)
+			(at 109.22 33.02 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10329,7 +11751,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 107.95 52.07 0)
+			(at 109.22 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10340,7 +11762,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 107.95 52.07 0)
+			(at 109.22 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10351,7 +11773,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 107.95 52.07 0)
+			(at 109.22 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10362,7 +11784,7 @@
 			)
 		)
 		(property "Product Name" ""
-			(at 107.95 52.07 0)
+			(at 109.22 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10373,7 +11795,7 @@
 			)
 		)
 		(property "Description P/N" ""
-			(at 107.95 52.07 0)
+			(at 109.22 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10384,7 +11806,7 @@
 			)
 		)
 		(property "Replacement" ""
-			(at 107.95 52.07 0)
+			(at 109.22 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10395,7 +11817,7 @@
 			)
 		)
 		(property "Function" ""
-			(at 107.95 52.07 0)
+			(at 109.22 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10423,7 +11845,7 @@
 	(symbol
 		(lib_name "Label_17")
 		(lib_id "Block_Template:Label")
-		(at 107.95 55.88 0)
+		(at 109.22 36.83 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10433,7 +11855,7 @@
 		(dnp no)
 		(uuid "0b71aad4-c0ab-4541-b645-a4c3db42a003")
 		(property "Reference" "D30"
-			(at 107.95 55.88 0)
+			(at 109.22 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10444,7 +11866,7 @@
 			)
 		)
 		(property "Value" "Управление КМ"
-			(at 107.95 55.88 0)
+			(at 109.22 36.83 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10456,7 +11878,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 107.95 55.88 0)
+			(at 109.22 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10467,7 +11889,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 107.95 55.88 0)
+			(at 109.22 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10478,7 +11900,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 107.95 55.88 0)
+			(at 109.22 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10489,7 +11911,7 @@
 			)
 		)
 		(property "Product Name" ""
-			(at 107.95 55.88 0)
+			(at 109.22 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10500,7 +11922,7 @@
 			)
 		)
 		(property "Description P/N" ""
-			(at 107.95 55.88 0)
+			(at 109.22 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10511,7 +11933,7 @@
 			)
 		)
 		(property "Replacement" ""
-			(at 107.95 55.88 0)
+			(at 109.22 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10522,7 +11944,7 @@
 			)
 		)
 		(property "Function" ""
-			(at 107.95 55.88 0)
+			(at 109.22 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10627,6 +12049,84 @@
 	)
 	(symbol
 		(lib_id "Block_Template:Arrow")
+		(at 168.91 151.13 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "11a04c25-d019-4e64-9f50-6413dfd815f2")
+		(property "Reference" "D62"
+			(at 166.624 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 168.91 151.13 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 168.91 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 168.91 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 168.91 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin ""
+			(uuid "686d1a16-6b00-4b32-b7b4-fb242d170fd0")
+		)
+		(instances
+			(project "PDU_Container_Functional_Sch"
+				(path "/65fc659f-7cf6-4f41-a76c-6258621b1616"
+					(reference "D62")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Block_Template:Arrow")
 		(at 231.14 114.3 0)
 		(unit 1)
 		(body_style 1)
@@ -10698,134 +12198,6 @@
 			(project "PDU_Container_Functional_Sch"
 				(path "/65fc659f-7cf6-4f41-a76c-6258621b1616"
 					(reference "D14")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_name "R_1")
-		(lib_id "Device:R")
-		(at 95.25 144.78 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "1b5f3beb-f2a8-4480-9ace-41c50f181faa")
-		(property "Reference" "R4"
-			(at 95.25 138.43 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "Резистор предзаряда"
-			(at 95.25 147.32 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.254)
-					(bold yes)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 95.25 146.558 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 95.25 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 95.25 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Product Name" ""
-			(at 95.25 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description P/N" ""
-			(at 95.25 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Replacement" ""
-			(at 95.25 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Function" ""
-			(at 95.25 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "a148552b-5d2e-4392-9fab-63df025c0f05")
-		)
-		(pin "1"
-			(uuid "3505c34c-0304-4be0-8204-33afb7b1f272")
-		)
-		(instances
-			(project "PDU_Container_Functional_Sch"
-				(path "/65fc659f-7cf6-4f41-a76c-6258621b1616"
-					(reference "R4")
 					(unit 1)
 				)
 			)
@@ -10961,7 +12333,7 @@
 	(symbol
 		(lib_name "Label_22")
 		(lib_id "Block_Template:Label")
-		(at 106.68 69.85 180)
+		(at 107.95 50.8 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10971,7 +12343,7 @@
 		(dnp no)
 		(uuid "1c89b377-ae5f-4aad-a20b-a28d41f87661")
 		(property "Reference" "D42"
-			(at 106.68 69.85 0)
+			(at 107.95 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10982,7 +12354,7 @@
 			)
 		)
 		(property "Value" "Обратная связь"
-			(at 106.68 69.85 0)
+			(at 107.95 50.8 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10994,7 +12366,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 106.68 69.85 0)
+			(at 107.95 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11005,7 +12377,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 106.68 69.85 0)
+			(at 107.95 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11016,7 +12388,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 106.68 69.85 0)
+			(at 107.95 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11027,7 +12399,7 @@
 			)
 		)
 		(property "Product Name" ""
-			(at 106.68 69.85 0)
+			(at 107.95 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11038,7 +12410,7 @@
 			)
 		)
 		(property "Description P/N" ""
-			(at 106.68 69.85 0)
+			(at 107.95 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11049,7 +12421,7 @@
 			)
 		)
 		(property "Replacement" ""
-			(at 106.68 69.85 0)
+			(at 107.95 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11060,7 +12432,7 @@
 			)
 		)
 		(property "Function" ""
-			(at 106.68 69.85 0)
+			(at 107.95 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11341,7 +12713,7 @@
 	(symbol
 		(lib_name "Label_1")
 		(lib_id "Block_Template:Label")
-		(at 181.61 140.97 90)
+		(at 181.61 138.43 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11351,7 +12723,7 @@
 		(dnp no)
 		(uuid "3153da2e-9187-49e7-94f7-88ea96b6cc1e")
 		(property "Reference" "D36"
-			(at 181.61 140.97 0)
+			(at 181.61 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11362,7 +12734,7 @@
 			)
 		)
 		(property "Value" "Измерение тока"
-			(at 181.61 140.97 0)
+			(at 181.61 138.43 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11374,7 +12746,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 181.61 140.97 0)
+			(at 181.61 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11385,7 +12757,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 181.61 140.97 0)
+			(at 181.61 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11396,7 +12768,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 181.61 140.97 0)
+			(at 181.61 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11407,7 +12779,7 @@
 			)
 		)
 		(property "Product Name" ""
-			(at 181.61 140.97 0)
+			(at 181.61 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11418,7 +12790,7 @@
 			)
 		)
 		(property "Description P/N" ""
-			(at 181.61 140.97 0)
+			(at 181.61 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11429,7 +12801,7 @@
 			)
 		)
 		(property "Replacement" ""
-			(at 181.61 140.97 0)
+			(at 181.61 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11440,7 +12812,7 @@
 			)
 		)
 		(property "Function" ""
-			(at 181.61 140.97 0)
+			(at 181.61 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11798,9 +13170,9 @@
 		)
 	)
 	(symbol
-		(lib_name "Label_3")
+		(lib_name "Label_38")
 		(lib_id "Block_Template:Label")
-		(at 62.23 55.88 0)
+		(at 85.09 96.52 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11808,9 +13180,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "392b4c5e-d123-4e2c-aa58-52f80aa7ccf9")
-		(property "Reference" "D55"
-			(at 62.23 55.88 0)
+		(uuid "37dbbdf6-220d-4a04-96ab-1b6d51ad82e4")
+		(property "Reference" "D65"
+			(at 85.09 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11820,8 +13192,8 @@
 				)
 			)
 		)
-		(property "Value" "CAN"
-			(at 62.23 57.912 0)
+		(property "Value" "Измерение напряжения"
+			(at 85.09 96.52 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11833,7 +13205,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 62.23 55.88 0)
+			(at 85.09 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11844,7 +13216,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 62.23 55.88 0)
+			(at 85.09 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11855,7 +13227,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 62.23 55.88 0)
+			(at 85.09 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11866,7 +13238,7 @@
 			)
 		)
 		(property "Product Name" ""
-			(at 62.23 55.88 0)
+			(at 85.09 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11877,7 +13249,7 @@
 			)
 		)
 		(property "Description P/N" ""
-			(at 62.23 55.88 0)
+			(at 85.09 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11888,7 +13260,7 @@
 			)
 		)
 		(property "Replacement" ""
-			(at 62.23 55.88 0)
+			(at 85.09 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11899,7 +13271,134 @@
 			)
 		)
 		(property "Function" ""
-			(at 62.23 55.88 0)
+			(at 85.09 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin ""
+			(uuid "82d25016-15a8-48a1-9880-99fd32776282")
+		)
+		(pin ""
+			(uuid "20f4deca-7925-4841-ab8b-1f7c3c15c689")
+		)
+		(instances
+			(project "PDU_Container_Functional_Sch"
+				(path "/65fc659f-7cf6-4f41-a76c-6258621b1616"
+					(reference "D65")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_name "Label_3")
+		(lib_id "Block_Template:Label")
+		(at 63.5 36.83 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "392b4c5e-d123-4e2c-aa58-52f80aa7ccf9")
+		(property "Reference" "D55"
+			(at 63.5 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "CAN"
+			(at 63.5 38.862 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+					(bold yes)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 63.5 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 63.5 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 63.5 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Product Name" ""
+			(at 63.5 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description P/N" ""
+			(at 63.5 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Replacement" ""
+			(at 63.5 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" ""
+			(at 63.5 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11925,161 +13424,6 @@
 			(project "PDU_Container_Functional_Sch"
 				(path "/65fc659f-7cf6-4f41-a76c-6258621b1616"
 					(reference "D55")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_name "Fujitsu_FTR-LYAA005x_3")
-		(lib_id "Relay:Fujitsu_FTR-LYAA005x")
-		(at 113.03 212.09 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "3a36b86b-ddb4-4c58-bc31-085d2d2a7e1d")
-		(property "Reference" "K6"
-			(at 113.03 196.85 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "Контактор"
-			(at 113.03 194.31 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.254)
-					(bold yes)
-				)
-			)
-		)
-		(property "Footprint" "Relay_THT:Relay_SPST-NO_Fujitsu_FTR-LYAA005x_FormA_Vertical"
-			(at 111.76 223.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" "https://www.fujitsu.com/sg/imagesgig5/ftr-ly.pdf"
-			(at 109.22 229.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" "Relay, SPST Form A, vertical mount, 5-60V coil, 6A, 250VAC, 28 x 5 x 15mm"
-			(at 113.03 212.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Product Name" ""
-			(at 113.03 212.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description P/N" ""
-			(at 113.03 212.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Replacement" ""
-			(at 113.03 212.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Function" ""
-			(at 113.03 212.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "A2"
-			(uuid "cdc5af1b-f298-445a-9496-d934c750d7c2")
-		)
-		(pin "A2"
-			(uuid "c5069f8c-8252-42a4-8911-dd996024d8d5")
-		)
-		(pin "A1"
-			(uuid "d56fbf78-1a06-4f26-975f-234a38b0cfd3")
-		)
-		(pin "A1"
-			(uuid "bc3a3211-e356-4c5f-99da-67b177d293ce")
-		)
-		(pin ""
-			(uuid "a2534432-e982-4694-ab9c-94f0dd4d534f")
-		)
-		(pin ""
-			(uuid "395491b4-fd40-4ca2-af7c-9a41b0392028")
-		)
-		(pin ""
-			(uuid "e028cf50-6cf9-489f-ab64-5eb4fd0c59b9")
-		)
-		(pin ""
-			(uuid "03a0a87e-6912-424e-9e73-8549ff932fb4")
-		)
-		(pin ""
-			(uuid "9159f8c5-551f-40aa-a594-34a1f890aa4a")
-		)
-		(pin ""
-			(uuid "d273f6cb-60ff-4481-92c7-4f44ad752dcb")
-		)
-		(instances
-			(project "PDU_Container_Functional_Sch"
-				(path "/65fc659f-7cf6-4f41-a76c-6258621b1616"
-					(reference "K6")
 					(unit 1)
 				)
 			)
@@ -12418,9 +13762,8 @@
 		)
 	)
 	(symbol
-		(lib_name "Fujitsu_FTR-LYAA005x_2")
-		(lib_id "Relay:Fujitsu_FTR-LYAA005x")
-		(at 113.03 179.07 270)
+		(lib_id "Block_Template:Arrow")
+		(at 168.91 78.74 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12429,9 +13772,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "466af486-0d90-4f15-a76b-47980f9197c0")
-		(property "Reference" "K5"
-			(at 113.03 163.83 90)
+		(uuid "48993d97-7372-4042-8fa7-a1337ebebb52")
+		(property "Reference" "D61"
+			(at 166.624 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12441,45 +13784,18 @@
 				)
 			)
 		)
-		(property "Value" "Контактор"
-			(at 113.03 161.29 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.254)
-					(bold yes)
-				)
-			)
-		)
-		(property "Footprint" "Relay_THT:Relay_SPST-NO_Fujitsu_FTR-LYAA005x_FormA_Vertical"
-			(at 111.76 190.5 0)
-			(hide yes)
+		(property "Value" ""
+			(at 168.91 78.74 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Datasheet" "https://www.fujitsu.com/sg/imagesgig5/ftr-ly.pdf"
-			(at 109.22 196.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" "Relay, SPST Form A, vertical mount, 5-60V coil, 6A, 250VAC, 28 x 5 x 15mm"
-			(at 113.03 179.07 0)
+		(property "Footprint" ""
+			(at 168.91 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12489,8 +13805,8 @@
 				)
 			)
 		)
-		(property "Product Name" ""
-			(at 113.03 179.07 0)
+		(property "Datasheet" ""
+			(at 168.91 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12500,8 +13816,8 @@
 				)
 			)
 		)
-		(property "Description P/N" ""
-			(at 113.03 179.07 0)
+		(property "Description" ""
+			(at 168.91 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12510,72 +13826,23 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(property "Replacement" ""
-			(at 113.03 179.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Function" ""
-			(at 113.03 179.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "A2"
-			(uuid "c627808b-a447-466e-bf5a-1d78d204649f")
-		)
-		(pin "A2"
-			(uuid "c765acde-dc41-422e-acd1-013bf9557aaa")
-		)
-		(pin "A1"
-			(uuid "a8985978-d6d7-40be-9e36-21e862a0908c")
-		)
-		(pin "A1"
-			(uuid "6f3b6072-50eb-498a-9d1c-450f04a599f6")
 		)
 		(pin ""
-			(uuid "7fb3332a-7391-40c4-b16f-60043edf0f6e")
-		)
-		(pin ""
-			(uuid "fdd26397-8f7a-4714-b08d-6ea6c1cb29dc")
-		)
-		(pin ""
-			(uuid "b42dd75d-6ed4-4ab3-9e4f-05cd21ffc97f")
-		)
-		(pin ""
-			(uuid "64d8c81b-4631-4e65-8ff9-e0c0fb5a81c2")
-		)
-		(pin ""
-			(uuid "a0f6b5ab-2ac0-402b-8c3e-544403526019")
-		)
-		(pin ""
-			(uuid "65a46ba5-7794-4edc-9c12-5756a1cdc0a1")
+			(uuid "37b25419-88c4-46ac-9f0b-07460bcc896a")
 		)
 		(instances
 			(project "PDU_Container_Functional_Sch"
 				(path "/65fc659f-7cf6-4f41-a76c-6258621b1616"
-					(reference "K5")
+					(reference "D61")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_name "Label_2")
+		(lib_name "Label_34")
 		(lib_id "Block_Template:Label")
-		(at 181.61 213.36 90)
+		(at 111.76 63.5 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12583,9 +13850,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "4ad0a284-6a68-4401-88d2-5159a54384a0")
-		(property "Reference" "D37"
-			(at 181.61 213.36 0)
+		(uuid "4a9090d8-b3bb-44db-83ab-d49507a82a2a")
+		(property "Reference" "D58"
+			(at 111.76 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12595,8 +13862,8 @@
 				)
 			)
 		)
-		(property "Value" "Измерение тока"
-			(at 181.61 213.36 0)
+		(property "Value" "Измерение напряжения"
+			(at 111.76 63.5 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12608,7 +13875,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 181.61 213.36 0)
+			(at 111.76 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12619,7 +13886,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 181.61 213.36 0)
+			(at 111.76 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12630,7 +13897,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 181.61 213.36 0)
+			(at 111.76 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12641,7 +13908,7 @@
 			)
 		)
 		(property "Product Name" ""
-			(at 181.61 213.36 0)
+			(at 111.76 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12652,7 +13919,7 @@
 			)
 		)
 		(property "Description P/N" ""
-			(at 181.61 213.36 0)
+			(at 111.76 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12663,7 +13930,7 @@
 			)
 		)
 		(property "Replacement" ""
-			(at 181.61 213.36 0)
+			(at 111.76 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12674,7 +13941,134 @@
 			)
 		)
 		(property "Function" ""
-			(at 181.61 213.36 0)
+			(at 111.76 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin ""
+			(uuid "d0510e9b-43e3-4897-a4d9-fadcac0a4663")
+		)
+		(pin ""
+			(uuid "6d155c7e-e9a4-4f6d-a68d-e3ce06e8f902")
+		)
+		(instances
+			(project "PDU_Container_Functional_Sch"
+				(path "/65fc659f-7cf6-4f41-a76c-6258621b1616"
+					(reference "D58")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_name "Label_2")
+		(lib_id "Block_Template:Label")
+		(at 181.61 210.82 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4ad0a284-6a68-4401-88d2-5159a54384a0")
+		(property "Reference" "D37"
+			(at 181.61 210.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Измерение тока"
+			(at 181.61 210.82 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+					(bold yes)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 181.61 210.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 181.61 210.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 181.61 210.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Product Name" ""
+			(at 181.61 210.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description P/N" ""
+			(at 181.61 210.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Replacement" ""
+			(at 181.61 210.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" ""
+			(at 181.61 210.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12702,7 +14096,7 @@
 	(symbol
 		(lib_name "Label_18")
 		(lib_id "Block_Template:Label")
-		(at 107.95 58.42 0)
+		(at 109.22 39.37 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12712,7 +14106,7 @@
 		(dnp no)
 		(uuid "4e7fa222-e449-4fa5-9ae1-0470f93c9de3")
 		(property "Reference" "D31"
-			(at 107.95 58.42 0)
+			(at 109.22 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12723,7 +14117,7 @@
 			)
 		)
 		(property "Value" "Управление КМ"
-			(at 107.95 58.42 0)
+			(at 109.22 39.37 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12735,7 +14129,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 107.95 58.42 0)
+			(at 109.22 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12746,7 +14140,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 107.95 58.42 0)
+			(at 109.22 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12757,7 +14151,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 107.95 58.42 0)
+			(at 109.22 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12768,7 +14162,7 @@
 			)
 		)
 		(property "Product Name" ""
-			(at 107.95 58.42 0)
+			(at 109.22 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12779,7 +14173,7 @@
 			)
 		)
 		(property "Description P/N" ""
-			(at 107.95 58.42 0)
+			(at 109.22 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12790,7 +14184,7 @@
 			)
 		)
 		(property "Replacement" ""
-			(at 107.95 58.42 0)
+			(at 109.22 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12801,7 +14195,7 @@
 			)
 		)
 		(property "Function" ""
-			(at 107.95 58.42 0)
+			(at 109.22 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12821,6 +14215,136 @@
 			(project "PDU_Container_Functional_Sch"
 				(path "/65fc659f-7cf6-4f41-a76c-6258621b1616"
 					(reference "D31")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_name "Block_1")
+		(lib_id "Block_Template:Block")
+		(at 181.61 177.8 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "53370753-7dd7-4760-81ef-4365cc6be78e")
+		(property "Reference" "D56"
+			(at 181.61 176.276 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Датчик тока"
+			(at 181.61 176.022 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+					(bold yes)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 181.61 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 181.61 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 181.61 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Product Name" ""
+			(at 181.61 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description P/N" ""
+			(at 181.61 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Replacement" ""
+			(at 181.61 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" ""
+			(at 181.61 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin ""
+			(uuid "c388a59d-3379-46a3-a303-fdea39d42239")
+		)
+		(pin ""
+			(uuid "8c98c779-ec9b-4db3-bd5c-c8372bbb3099")
+		)
+		(pin ""
+			(uuid "01988174-2610-434b-b8b8-ad5464ef8052")
+		)
+		(instances
+			(project "PDU_Container_Functional_Sch"
+				(path "/65fc659f-7cf6-4f41-a76c-6258621b1616"
+					(reference "D56")
 					(unit 1)
 				)
 			)
@@ -12952,7 +14476,7 @@
 	(symbol
 		(lib_name "Label_19")
 		(lib_id "Block_Template:Label")
-		(at 107.95 63.5 0)
+		(at 109.22 44.45 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12962,7 +14486,7 @@
 		(dnp no)
 		(uuid "5510c20e-2610-4898-bd0f-05ecb66e59d8")
 		(property "Reference" "D33"
-			(at 107.95 63.5 0)
+			(at 109.22 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12973,7 +14497,7 @@
 			)
 		)
 		(property "Value" "Управление КМ"
-			(at 107.95 63.5 0)
+			(at 109.22 44.45 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12985,7 +14509,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 107.95 63.5 0)
+			(at 109.22 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12996,7 +14520,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 107.95 63.5 0)
+			(at 109.22 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13007,7 +14531,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 107.95 63.5 0)
+			(at 109.22 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13018,7 +14542,7 @@
 			)
 		)
 		(property "Product Name" ""
-			(at 107.95 63.5 0)
+			(at 109.22 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13029,7 +14553,7 @@
 			)
 		)
 		(property "Description P/N" ""
-			(at 107.95 63.5 0)
+			(at 109.22 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13040,7 +14564,7 @@
 			)
 		)
 		(property "Replacement" ""
-			(at 107.95 63.5 0)
+			(at 109.22 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13051,7 +14575,7 @@
 			)
 		)
 		(property "Function" ""
-			(at 107.95 63.5 0)
+			(at 109.22 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13071,6 +14595,133 @@
 			(project "PDU_Container_Functional_Sch"
 				(path "/65fc659f-7cf6-4f41-a76c-6258621b1616"
 					(reference "D33")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_name "Label_4")
+		(lib_id "Block_Template:Label")
+		(at 111.76 60.96 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "59cab5ee-ec99-4dd3-9bd5-91fd6f918e24")
+		(property "Reference" "D57"
+			(at 111.76 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Измерение напряжения"
+			(at 111.76 60.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+					(bold yes)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 111.76 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 111.76 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 111.76 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Product Name" ""
+			(at 111.76 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description P/N" ""
+			(at 111.76 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Replacement" ""
+			(at 111.76 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" ""
+			(at 111.76 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin ""
+			(uuid "64cc30d8-f52e-4101-834a-34d2deaba3da")
+		)
+		(pin ""
+			(uuid "9456f834-edc2-4a5b-9c86-7d54007da4cb")
+		)
+		(instances
+			(project "PDU_Container_Functional_Sch"
+				(path "/65fc659f-7cf6-4f41-a76c-6258621b1616"
+					(reference "D57")
 					(unit 1)
 				)
 			)
@@ -13158,7 +14809,7 @@
 	(symbol
 		(lib_name "Block_6")
 		(lib_id "Block_Template:Block")
-		(at 83.82 48.26 0)
+		(at 85.09 29.21 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13168,7 +14819,7 @@
 		(dnp no)
 		(uuid "67184ad4-95f8-47e0-a298-9851b0c5730e")
 		(property "Reference" "D23"
-			(at 83.82 46.736 0)
+			(at 85.09 27.686 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13179,7 +14830,7 @@
 			)
 		)
 		(property "Value" "MCU"
-			(at 83.82 46.482 0)
+			(at 85.09 27.432 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13191,7 +14842,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 83.82 48.26 0)
+			(at 85.09 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13202,7 +14853,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 83.82 48.26 0)
+			(at 85.09 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13213,7 +14864,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 83.82 48.26 0)
+			(at 85.09 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13224,7 +14875,7 @@
 			)
 		)
 		(property "Product Name" ""
-			(at 83.82 48.26 0)
+			(at 85.09 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13235,7 +14886,7 @@
 			)
 		)
 		(property "Description P/N" ""
-			(at 83.82 48.26 0)
+			(at 85.09 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13246,7 +14897,7 @@
 			)
 		)
 		(property "Replacement" ""
-			(at 83.82 48.26 0)
+			(at 85.09 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13257,7 +14908,7 @@
 			)
 		)
 		(property "Function" ""
-			(at 83.82 48.26 0)
+			(at 85.09 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13306,10 +14957,174 @@
 		(pin ""
 			(uuid "b990e728-916b-4ed2-ad23-41173a15bd63")
 		)
+		(pin ""
+			(uuid "38349698-3e9a-457b-9bd5-66833d1ba593")
+		)
+		(pin ""
+			(uuid "cb41dadb-1496-4d77-a1f4-a2cd30c2c0c2")
+		)
+		(pin ""
+			(uuid "7f055759-74a6-4038-826b-fe4a9b0642db")
+		)
 		(instances
 			(project "PDU_Container_Functional_Sch"
 				(path "/65fc659f-7cf6-4f41-a76c-6258621b1616"
 					(reference "D23")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_name "Fujitsu_FTR-LYAA005x_1")
+		(lib_id "Relay:Fujitsu_FTR-LYAA005x")
+		(at 113.03 139.7 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6b7632d2-4783-47bf-b5f0-170addca3858")
+		(property "Reference" "K4"
+			(at 113.03 124.46 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Контактор"
+			(at 113.03 121.92 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+					(bold yes)
+				)
+			)
+		)
+		(property "Footprint" "Relay_THT:Relay_SPST-NO_Fujitsu_FTR-LYAA005x_FormA_Vertical"
+			(at 111.76 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" "https://www.fujitsu.com/sg/imagesgig5/ftr-ly.pdf"
+			(at 109.22 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" "Relay, SPST Form A, vertical mount, 5-60V coil, 6A, 250VAC, 28 x 5 x 15mm"
+			(at 113.03 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Product Name" ""
+			(at 113.03 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description P/N" ""
+			(at 113.03 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Replacement" ""
+			(at 113.03 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" ""
+			(at 113.03 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "A2"
+			(uuid "e4b1d402-b23b-45e0-9da5-b4afc1795e38")
+		)
+		(pin "A2"
+			(uuid "3d119b4b-12f3-4d85-9583-2b36c4fc4529")
+		)
+		(pin "A1"
+			(uuid "adc22e7c-6b36-4093-9ba3-30427ca268bd")
+		)
+		(pin "A1"
+			(uuid "68eaa130-822d-45d7-aaa3-1dd9e006f93d")
+		)
+		(pin ""
+			(uuid "529406d0-1e30-4de4-bd61-5078dcbb6bd8")
+		)
+		(pin ""
+			(uuid "0d850080-d7fd-4009-880b-747a09153389")
+		)
+		(pin ""
+			(uuid "4fbd280d-c6e9-4811-bbbd-953015418ebb")
+		)
+		(pin ""
+			(uuid "2f8b4c00-c957-4102-82ec-45d7693bc15e")
+		)
+		(pin ""
+			(uuid "ff771122-6b2e-4da4-9148-8da9e16245b9")
+		)
+		(pin ""
+			(uuid "eb1b7367-9260-4943-8ad9-aefb4c3219b2")
+		)
+		(instances
+			(project "PDU_Container_Functional_Sch"
+				(path "/65fc659f-7cf6-4f41-a76c-6258621b1616"
+					(reference "K4")
 					(unit 1)
 				)
 			)
@@ -13395,6 +15210,7 @@
 		)
 	)
 	(symbol
+		(lib_name "Conn_01x01_1")
 		(lib_id "Connector_Generic:Conn_01x01")
 		(at 54.61 111.76 180)
 		(unit 1)
@@ -13512,6 +15328,133 @@
 			(project "PDU_Container_Functional_Sch"
 				(path "/65fc659f-7cf6-4f41-a76c-6258621b1616"
 					(reference "J1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_name "Label_35")
+		(lib_id "Block_Template:Label")
+		(at 111.76 66.04 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7a9d85b3-485c-4e6a-833d-498396fbf4eb")
+		(property "Reference" "D59"
+			(at 111.76 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Измерение напряжения"
+			(at 111.76 66.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+					(bold yes)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 111.76 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 111.76 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 111.76 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Product Name" ""
+			(at 111.76 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description P/N" ""
+			(at 111.76 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Replacement" ""
+			(at 111.76 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" ""
+			(at 111.76 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin ""
+			(uuid "2b6caf94-7d3a-4101-a933-615d4bd36949")
+		)
+		(pin ""
+			(uuid "0e24360d-badc-4c57-90a5-cdcc05641bdb")
+		)
+		(instances
+			(project "PDU_Container_Functional_Sch"
+				(path "/65fc659f-7cf6-4f41-a76c-6258621b1616"
+					(reference "D59")
 					(unit 1)
 				)
 			)
@@ -13639,6 +15582,134 @@
 			(project "PDU_Container_Functional_Sch"
 				(path "/65fc659f-7cf6-4f41-a76c-6258621b1616"
 					(reference "D48")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_name "R_2")
+		(lib_id "Device:R")
+		(at 95.25 144.78 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8e738d5b-a9d2-4158-a170-2bfb044a9ba6")
+		(property "Reference" "R6"
+			(at 95.25 138.43 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Резистор предзаряда"
+			(at 95.25 147.32 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+					(bold yes)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 95.25 146.558 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 95.25 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 95.25 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Product Name" ""
+			(at 95.25 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description P/N" ""
+			(at 95.25 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Replacement" ""
+			(at 95.25 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" ""
+			(at 95.25 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "a9f8219c-f0b2-4e14-b62c-d8c33cb672a4")
+		)
+		(pin "1"
+			(uuid "e5fee633-3ee6-424d-970f-4d909018bdca")
+		)
+		(instances
+			(project "PDU_Container_Functional_Sch"
+				(path "/65fc659f-7cf6-4f41-a76c-6258621b1616"
+					(reference "R6")
 					(unit 1)
 				)
 			)
@@ -13803,7 +15874,7 @@
 	)
 	(symbol
 		(lib_id "Block_Template:Arrow")
-		(at 176.53 224.79 180)
+		(at 176.53 222.25 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13814,7 +15885,7 @@
 		(fields_autoplaced yes)
 		(uuid "9bca5fbf-aa80-4a0c-a7aa-ad3edd63444f")
 		(property "Reference" "D54"
-			(at 176.53 227.076 0)
+			(at 176.53 224.536 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13825,7 +15896,7 @@
 			)
 		)
 		(property "Value" ""
-			(at 176.53 224.79 0)
+			(at 176.53 222.25 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13835,7 +15906,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 176.53 224.79 0)
+			(at 176.53 222.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13846,7 +15917,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 176.53 224.79 0)
+			(at 176.53 222.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13857,7 +15928,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 176.53 224.79 0)
+			(at 176.53 222.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14263,7 +16334,7 @@
 	(symbol
 		(lib_name "Label_20")
 		(lib_id "Block_Template:Label")
-		(at 107.95 60.96 0)
+		(at 109.22 41.91 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14273,7 +16344,7 @@
 		(dnp no)
 		(uuid "a9bfe044-6f13-4aa6-89dc-f704f8d1c9f6")
 		(property "Reference" "D32"
-			(at 107.95 60.96 0)
+			(at 109.22 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14284,7 +16355,7 @@
 			)
 		)
 		(property "Value" "Управление КМ"
-			(at 107.95 60.96 0)
+			(at 109.22 41.91 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14296,7 +16367,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 107.95 60.96 0)
+			(at 109.22 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14307,7 +16378,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 107.95 60.96 0)
+			(at 109.22 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14318,7 +16389,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 107.95 60.96 0)
+			(at 109.22 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14329,7 +16400,7 @@
 			)
 		)
 		(property "Product Name" ""
-			(at 107.95 60.96 0)
+			(at 109.22 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14340,7 +16411,7 @@
 			)
 		)
 		(property "Description P/N" ""
-			(at 107.95 60.96 0)
+			(at 109.22 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14351,7 +16422,7 @@
 			)
 		)
 		(property "Replacement" ""
-			(at 107.95 60.96 0)
+			(at 109.22 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14362,7 +16433,7 @@
 			)
 		)
 		(property "Function" ""
-			(at 107.95 60.96 0)
+			(at 109.22 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14645,6 +16716,161 @@
 		)
 	)
 	(symbol
+		(lib_name "Fujitsu_FTR-LYAA005x_3")
+		(lib_id "Relay:Fujitsu_FTR-LYAA005x")
+		(at 113.03 212.09 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b559cf13-6d0e-4b8f-bd0b-034ce99fd4f0")
+		(property "Reference" "K6"
+			(at 113.03 196.85 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Контактор"
+			(at 113.03 194.31 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+					(bold yes)
+				)
+			)
+		)
+		(property "Footprint" "Relay_THT:Relay_SPST-NO_Fujitsu_FTR-LYAA005x_FormA_Vertical"
+			(at 111.76 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" "https://www.fujitsu.com/sg/imagesgig5/ftr-ly.pdf"
+			(at 109.22 229.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" "Relay, SPST Form A, vertical mount, 5-60V coil, 6A, 250VAC, 28 x 5 x 15mm"
+			(at 113.03 212.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Product Name" ""
+			(at 113.03 212.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description P/N" ""
+			(at 113.03 212.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Replacement" ""
+			(at 113.03 212.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" ""
+			(at 113.03 212.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "A2"
+			(uuid "53255fbd-faeb-4c4a-999a-ffc616ef2103")
+		)
+		(pin "A2"
+			(uuid "187c6c3b-81e2-4f8b-a917-7352350596ef")
+		)
+		(pin "A1"
+			(uuid "2fbb2659-00fb-4151-9f37-6c0e0729a214")
+		)
+		(pin "A1"
+			(uuid "4387e31a-0180-4401-a406-ab3b468f51c8")
+		)
+		(pin ""
+			(uuid "6278f30b-d074-4c43-8926-70c5b6ffe3b7")
+		)
+		(pin ""
+			(uuid "caedfda0-6ba3-48bf-b96c-b86ac4c11863")
+		)
+		(pin ""
+			(uuid "37e5a2d9-e8ae-4656-aa86-7c2e8fe57bf7")
+		)
+		(pin ""
+			(uuid "c7bac1d7-8736-4080-89e5-4bc326518415")
+		)
+		(pin ""
+			(uuid "d5098589-d6ae-4cf0-a6ae-d6bb24ff2d59")
+		)
+		(pin ""
+			(uuid "4053f8f6-59e8-4364-a88f-99973ed7b7c0")
+		)
+		(instances
+			(project "PDU_Container_Functional_Sch"
+				(path "/65fc659f-7cf6-4f41-a76c-6258621b1616"
+					(reference "K6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_name "Label_14")
 		(lib_id "Block_Template:Label")
 		(at 99.06 200.66 0)
@@ -14850,9 +17076,9 @@
 		)
 	)
 	(symbol
-		(lib_name "Label_24")
+		(lib_name "Label_37")
 		(lib_id "Block_Template:Label")
-		(at 63.5 49.53 0)
+		(at 168.91 171.45 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14860,9 +17086,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "c328f7ea-a84e-4f4e-b654-243fe5851e42")
-		(property "Reference" "D35"
-			(at 63.5 49.53 0)
+		(uuid "c138f376-b138-4199-9fed-9b3d03a5c85a")
+		(property "Reference" "D63"
+			(at 168.91 171.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14872,8 +17098,8 @@
 				)
 			)
 		)
-		(property "Value" "+24V"
-			(at 63.5 49.53 0)
+		(property "Value" "Измерение напряжения"
+			(at 168.91 171.45 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14885,7 +17111,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 63.5 49.53 0)
+			(at 168.91 171.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14896,7 +17122,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 63.5 49.53 0)
+			(at 168.91 171.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14907,7 +17133,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 63.5 49.53 0)
+			(at 168.91 171.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14918,7 +17144,7 @@
 			)
 		)
 		(property "Product Name" ""
-			(at 63.5 49.53 0)
+			(at 168.91 171.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14929,7 +17155,7 @@
 			)
 		)
 		(property "Description P/N" ""
-			(at 63.5 49.53 0)
+			(at 168.91 171.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14940,7 +17166,7 @@
 			)
 		)
 		(property "Replacement" ""
-			(at 63.5 49.53 0)
+			(at 168.91 171.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14951,7 +17177,134 @@
 			)
 		)
 		(property "Function" ""
-			(at 63.5 49.53 0)
+			(at 168.91 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin ""
+			(uuid "7eda35b9-8a08-44e7-bc3f-f18074a593ad")
+		)
+		(pin ""
+			(uuid "084d2f2b-6c77-462e-9041-039320423143")
+		)
+		(instances
+			(project "PDU_Container_Functional_Sch"
+				(path "/65fc659f-7cf6-4f41-a76c-6258621b1616"
+					(reference "D63")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_name "Label_24")
+		(lib_id "Block_Template:Label")
+		(at 64.77 30.48 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c328f7ea-a84e-4f4e-b654-243fe5851e42")
+		(property "Reference" "D35"
+			(at 64.77 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+24V"
+			(at 64.77 30.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+					(bold yes)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 64.77 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 64.77 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 64.77 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Product Name" ""
+			(at 64.77 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description P/N" ""
+			(at 64.77 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Replacement" ""
+			(at 64.77 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" ""
+			(at 64.77 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14971,6 +17324,133 @@
 			(project "PDU_Container_Functional_Sch"
 				(path "/65fc659f-7cf6-4f41-a76c-6258621b1616"
 					(reference "D35")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_name "Label_36")
+		(lib_id "Block_Template:Label")
+		(at 168.91 99.06 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c6e4b487-3fde-42e2-9209-7bff1e2266b2")
+		(property "Reference" "D60"
+			(at 168.91 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Измерение напряжения"
+			(at 168.91 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+					(bold yes)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 168.91 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 168.91 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 168.91 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Product Name" ""
+			(at 168.91 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description P/N" ""
+			(at 168.91 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Replacement" ""
+			(at 168.91 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" ""
+			(at 168.91 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin ""
+			(uuid "7ba2beb8-0d17-44b5-af94-3cf8f8f44e8d")
+		)
+		(pin ""
+			(uuid "40e4d44a-7295-4149-a428-dc3b7324d9a6")
+		)
+		(instances
+			(project "PDU_Container_Functional_Sch"
+				(path "/65fc659f-7cf6-4f41-a76c-6258621b1616"
+					(reference "D60")
 					(unit 1)
 				)
 			)
@@ -15232,7 +17712,7 @@
 	)
 	(symbol
 		(lib_id "Block_Template:Arrow")
-		(at 176.53 152.4 180)
+		(at 176.53 149.86 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15243,7 +17723,7 @@
 		(fields_autoplaced yes)
 		(uuid "d160fb9b-0949-4628-a6c2-44b11d48487c")
 		(property "Reference" "D24"
-			(at 176.53 154.686 0)
+			(at 176.53 152.146 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15254,7 +17734,7 @@
 			)
 		)
 		(property "Value" ""
-			(at 176.53 152.4 0)
+			(at 176.53 149.86 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15264,7 +17744,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 176.53 152.4 0)
+			(at 176.53 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15275,7 +17755,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 176.53 152.4 0)
+			(at 176.53 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15286,7 +17766,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 176.53 152.4 0)
+			(at 176.53 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15309,9 +17789,8 @@
 		)
 	)
 	(symbol
-		(lib_name "Fujitsu_FTR-LYAA005x_1")
-		(lib_id "Relay:Fujitsu_FTR-LYAA005x")
-		(at 113.03 139.7 270)
+		(lib_id "Block_Template:Arrow")
+		(at 85.09 76.2 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15320,9 +17799,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "d1a4d17a-372a-46be-975e-e018131c138d")
-		(property "Reference" "K4"
-			(at 113.03 124.46 90)
+		(uuid "d1bb8401-969b-42e4-b81d-eac194596c88")
+		(property "Reference" "D64"
+			(at 82.804 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15332,45 +17811,18 @@
 				)
 			)
 		)
-		(property "Value" "Контактор"
-			(at 113.03 121.92 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.254)
-					(bold yes)
-				)
-			)
-		)
-		(property "Footprint" "Relay_THT:Relay_SPST-NO_Fujitsu_FTR-LYAA005x_FormA_Vertical"
-			(at 111.76 151.13 0)
-			(hide yes)
+		(property "Value" ""
+			(at 85.09 76.2 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Datasheet" "https://www.fujitsu.com/sg/imagesgig5/ftr-ly.pdf"
-			(at 109.22 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" "Relay, SPST Form A, vertical mount, 5-60V coil, 6A, 250VAC, 28 x 5 x 15mm"
-			(at 113.03 139.7 0)
+		(property "Footprint" ""
+			(at 85.09 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15380,8 +17832,8 @@
 				)
 			)
 		)
-		(property "Product Name" ""
-			(at 113.03 139.7 0)
+		(property "Datasheet" ""
+			(at 85.09 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15391,8 +17843,8 @@
 				)
 			)
 		)
-		(property "Description P/N" ""
-			(at 113.03 139.7 0)
+		(property "Description" ""
+			(at 85.09 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15401,63 +17853,14 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(property "Replacement" ""
-			(at 113.03 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Function" ""
-			(at 113.03 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "A2"
-			(uuid "b2426d05-9244-42ec-8793-ce36665e8584")
-		)
-		(pin "A2"
-			(uuid "f5cf6cf1-d160-4df5-b001-2c7e0e8dddd4")
-		)
-		(pin "A1"
-			(uuid "5d258616-e0fa-4932-b7b6-457919381463")
-		)
-		(pin "A1"
-			(uuid "d40e2f3e-91a6-434a-adeb-be9164596e2c")
 		)
 		(pin ""
-			(uuid "1e9da022-7e5b-47e3-ada5-5a377890d6d2")
-		)
-		(pin ""
-			(uuid "52b3e995-f3fb-4fda-918e-ecc3031b1b63")
-		)
-		(pin ""
-			(uuid "ab875518-0290-4eb0-824c-e20776926a1a")
-		)
-		(pin ""
-			(uuid "123215d8-c935-40f8-b240-10c966c9ea8b")
-		)
-		(pin ""
-			(uuid "841fba0e-eef4-453e-9715-d2f51eef39e8")
-		)
-		(pin ""
-			(uuid "c26338bf-33c6-4a73-845d-7b8e95b9a350")
+			(uuid "55935095-84ba-4235-b872-5a885eaf0571")
 		)
 		(instances
 			(project "PDU_Container_Functional_Sch"
 				(path "/65fc659f-7cf6-4f41-a76c-6258621b1616"
-					(reference "K4")
+					(reference "D64")
 					(unit 1)
 				)
 			)
@@ -15466,7 +17869,7 @@
 	(symbol
 		(lib_name "Label_27")
 		(lib_id "Block_Template:Label")
-		(at 106.68 74.93 180)
+		(at 107.95 55.88 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15476,7 +17879,7 @@
 		(dnp no)
 		(uuid "d3eebab8-8b90-44c1-b0bd-d91d53e64050")
 		(property "Reference" "D44"
-			(at 106.68 74.93 0)
+			(at 107.95 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15487,7 +17890,7 @@
 			)
 		)
 		(property "Value" "Обратная связь"
-			(at 106.68 74.93 0)
+			(at 107.95 55.88 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15499,7 +17902,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 106.68 74.93 0)
+			(at 107.95 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15510,7 +17913,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 106.68 74.93 0)
+			(at 107.95 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15521,7 +17924,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 106.68 74.93 0)
+			(at 107.95 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15532,7 +17935,7 @@
 			)
 		)
 		(property "Product Name" ""
-			(at 106.68 74.93 0)
+			(at 107.95 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15543,7 +17946,7 @@
 			)
 		)
 		(property "Description P/N" ""
-			(at 106.68 74.93 0)
+			(at 107.95 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15554,7 +17957,7 @@
 			)
 		)
 		(property "Replacement" ""
-			(at 106.68 74.93 0)
+			(at 107.95 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15565,7 +17968,7 @@
 			)
 		)
 		(property "Function" ""
-			(at 106.68 74.93 0)
+			(at 107.95 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15718,136 +18121,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Block_4")
-		(lib_id "Block_Template:Block")
-		(at 181.61 177.8 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "d6f2be54-8329-4c1a-952f-d751ac6cc35d")
-		(property "Reference" "D11"
-			(at 181.61 176.276 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "Датчик тока"
-			(at 181.61 176.022 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.254)
-					(bold yes)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 181.61 177.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 181.61 177.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 181.61 177.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Product Name" ""
-			(at 181.61 177.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description P/N" ""
-			(at 181.61 177.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Replacement" ""
-			(at 181.61 177.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Function" ""
-			(at 181.61 177.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin ""
-			(uuid "8e0b1e28-411a-4da7-99be-f02b213aa8af")
-		)
-		(pin ""
-			(uuid "a5553cca-8334-4515-b440-b3bc552e1f34")
-		)
-		(pin ""
-			(uuid "d95b69bf-3b3d-4d72-8546-c36e4190d517")
-		)
-		(instances
-			(project "PDU_Container_Functional_Sch"
-				(path "/65fc659f-7cf6-4f41-a76c-6258621b1616"
-					(reference "D11")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Block_Template:Arrow")
 		(at 231.14 193.04 0)
 		(unit 1)
@@ -15928,7 +18201,7 @@
 	(symbol
 		(lib_name "Label_15")
 		(lib_id "Block_Template:Label")
-		(at 107.95 49.53 0)
+		(at 109.22 30.48 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15938,7 +18211,7 @@
 		(dnp no)
 		(uuid "d923459e-7327-4eef-ba0f-4a87240aa070")
 		(property "Reference" "D28"
-			(at 107.95 49.53 0)
+			(at 109.22 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15949,7 +18222,7 @@
 			)
 		)
 		(property "Value" "Измерение тока"
-			(at 107.95 49.53 0)
+			(at 109.22 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15961,7 +18234,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 107.95 49.53 0)
+			(at 109.22 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15972,7 +18245,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 107.95 49.53 0)
+			(at 109.22 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15983,7 +18256,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 107.95 49.53 0)
+			(at 109.22 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15994,7 +18267,7 @@
 			)
 		)
 		(property "Product Name" ""
-			(at 107.95 49.53 0)
+			(at 109.22 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16005,7 +18278,7 @@
 			)
 		)
 		(property "Description P/N" ""
-			(at 107.95 49.53 0)
+			(at 109.22 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16016,7 +18289,7 @@
 			)
 		)
 		(property "Replacement" ""
-			(at 107.95 49.53 0)
+			(at 109.22 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16027,7 +18300,7 @@
 			)
 		)
 		(property "Function" ""
-			(at 107.95 49.53 0)
+			(at 109.22 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16542,7 +18815,7 @@
 	(symbol
 		(lib_name "Label_21")
 		(lib_id "Block_Template:Label")
-		(at 106.68 67.31 180)
+		(at 107.95 48.26 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -16552,7 +18825,7 @@
 		(dnp no)
 		(uuid "e81ad1f5-d8dd-42e9-839a-e73533d46847")
 		(property "Reference" "D41"
-			(at 106.68 67.31 0)
+			(at 107.95 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16563,7 +18836,7 @@
 			)
 		)
 		(property "Value" "Обратная связь"
-			(at 106.68 67.31 0)
+			(at 107.95 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16575,7 +18848,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 106.68 67.31 0)
+			(at 107.95 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16586,7 +18859,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 106.68 67.31 0)
+			(at 107.95 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16597,7 +18870,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 106.68 67.31 0)
+			(at 107.95 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16608,7 +18881,7 @@
 			)
 		)
 		(property "Product Name" ""
-			(at 106.68 67.31 0)
+			(at 107.95 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16619,7 +18892,7 @@
 			)
 		)
 		(property "Description P/N" ""
-			(at 106.68 67.31 0)
+			(at 107.95 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16630,7 +18903,7 @@
 			)
 		)
 		(property "Replacement" ""
-			(at 106.68 67.31 0)
+			(at 107.95 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16641,7 +18914,7 @@
 			)
 		)
 		(property "Function" ""
-			(at 106.68 67.31 0)
+			(at 107.95 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16669,7 +18942,7 @@
 	(symbol
 		(lib_name "Label_23")
 		(lib_id "Block_Template:Label")
-		(at 106.68 72.39 180)
+		(at 107.95 53.34 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -16679,7 +18952,7 @@
 		(dnp no)
 		(uuid "ec98d937-4a80-41a1-826e-93c719e48d03")
 		(property "Reference" "D43"
-			(at 106.68 72.39 0)
+			(at 107.95 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16690,7 +18963,7 @@
 			)
 		)
 		(property "Value" "Обратная связь"
-			(at 106.68 72.39 0)
+			(at 107.95 53.34 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16702,7 +18975,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 106.68 72.39 0)
+			(at 107.95 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16713,7 +18986,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 106.68 72.39 0)
+			(at 107.95 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16724,7 +18997,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 106.68 72.39 0)
+			(at 107.95 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16735,7 +19008,7 @@
 			)
 		)
 		(property "Product Name" ""
-			(at 106.68 72.39 0)
+			(at 107.95 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16746,7 +19019,7 @@
 			)
 		)
 		(property "Description P/N" ""
-			(at 106.68 72.39 0)
+			(at 107.95 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16757,7 +19030,7 @@
 			)
 		)
 		(property "Replacement" ""
-			(at 106.68 72.39 0)
+			(at 107.95 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16768,7 +19041,7 @@
 			)
 		)
 		(property "Function" ""
-			(at 106.68 72.39 0)
+			(at 107.95 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16794,7 +19067,7 @@
 		)
 	)
 	(symbol
-		(lib_name "R_1")
+		(lib_name "R_2")
 		(lib_id "Device:R")
 		(at 95.25 217.17 90)
 		(unit 1)
